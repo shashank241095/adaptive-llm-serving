@@ -1,0 +1,5 @@
+label,context,duration_sec,direction
+Frozen calibration,calibration,545.0166673820931,Two TP2 → Four replicas
+Short / Greedy,live within workload,486.193,Two TP2 → Four replicas
+Long / V2,live within workload,369.366,Two TP2 → Four replicas
+V2 Long setup,setup outside workload,630.517,Four replicas → Two TP2

@@ -1,0 +1,21 @@
+asset,kind,suggested_placement,caption,pdf
+architecture_system,conceptual,main,"Logical gateway, scheduler, observer and experiment control path. Request records are benchmark outputs; diagram is not a measured network map.",figures/pdf/architecture_system.pdf
+architecture_gpu_topologies,conceptual,main,"Logical TP1, TP2 and TP4 engine groupings across four GPUs. TP4 is historical only in this study’s final protocol.",figures/pdf/architecture_gpu_topologies.pdf
+architecture_v2_workflow,conceptual,main,"Focused controller decision using frozen capacity, switching cost, safety factor and supplied duration hint.",figures/pdf/architecture_v2_workflow.pdf
+historical_characterization_throughput_polished,measured,main,"Historical allocation, 75 cells, one trial per cell; throughput includes elapsed drain, not steady-state capacity.",figures/pdf/historical_characterization_throughput_polished.pdf
+historical_characterization_latency_polished,measured,supplement,Historical successful-request P95 from archived summaries; one trial per cell.,figures/pdf/historical_characterization_latency_polished.pdf
+historical_switch_heatmap,measured,main,One historical measurement per directed transition; elapsed seconds.,figures/pdf/historical_switch_heatmap.pdf
+historical_switch_readiness_polished,measured,supplement,"Model health readiness and total transition time are cumulative, not additive.",figures/pdf/historical_switch_readiness_polished.pdf
+hardware_matched_windows,measured,supplement,"Allocations 2 and 3, common 90–150 s completion window; remaining configuration differences may confound comparison.",figures/pdf/hardware_matched_windows.pdf
+hardware_tp2_diagnostics,measured,supplement,Backend per-request median tokens/s; allocation and sampler comparisons do not establish causality.,figures/pdf/hardware_tp2_diagnostics.pdf
+historical_v1_performance,measured,main,"Two repetitions per policy, including drain normalized by offered duration; separate from focused V2.",figures/pdf/historical_v1_performance.pdf
+historical_v1_outcomes,measured,supplement,"Historical outcomes per repetition; proxy baseline is local, not external system implementation.",figures/pdf/historical_v1_outcomes.pdf
+calibration_early_vs_sustained,measured,main,Matched early completion windows and descriptive final 300 s; four no-switch runs.,figures/pdf/calibration_early_vs_sustained.pdf
+v2_policy_comparison,measured,main,"Within-window completions, one repetition per cell; Static-Best is preconfigured, adaptive policies and Static-Current start on Two TP2.",figures/pdf/v2_policy_comparison.pdf
+v2_completion_timeline,measured,main,60-second completion bins; switch timing based on measured harness intervals.,figures/pdf/v2_completion_timeline.pdf
+v2_http_outcomes,measured,main,HTTP outcomes include drain; 503 responses associated with intentional reconfiguration.,figures/pdf/v2_http_outcomes.pdf
+v2_success_latency_ecdf,measured,main,"Empirical distribution conditional on HTTP 200; failures excluded, one run per configuration.",figures/pdf/v2_success_latency_ecdf.pdf
+v2_prediction_vs_measured,mixed,supplement,Frozen model predictions and observed within-window completions are distinguished.,figures/pdf/v2_prediction_vs_measured.pdf
+modeled_duration_sensitivity_polished,modeled,main,"Deterministic model, constant rates, zero service while switching, 70 s observation approximation; not new experiments.",figures/pdf/modeled_duration_sensitivity_polished.pdf
+modeled_switch_cost_sensitivity,modeled,supplement,Realized cost sensitivity with frozen controller decisions; not new experiments.,figures/pdf/modeled_switch_cost_sensitivity.pdf
+modeled_estimation_sensitivity,modeled,supplement,Duration and target capacity estimation error grid; regret relative to best stay/switch action under modeled conditions.,figures/pdf/modeled_estimation_sensitivity.pdf

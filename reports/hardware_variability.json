@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "rows": 12,
+  "notes": [
+    "Matched common completion window; duration and configuration can still differ across allocations.",
+    "Unmatched cells not plotted in paired bars.",
+    "Diagnostics use reported backend per-request metric, not aggregate throughput.",
+    "No causal claim about hardware, topology links or sampler."
+  ]
+}

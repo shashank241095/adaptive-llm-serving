@@ -1,0 +1,77 @@
+{
+  "cooldown_seconds": 15,
+  "duration_seconds": 30,
+  "gateway_url": "http://127.0.0.1:8000/generate",
+  "git_commit": "unknown",
+  "hostname": "[withheld]",
+  "model": "Qwen/Qwen3-8B",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "profile": "scout",
+  "prompt_pool_size": 32,
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "rate_order": "asc",
+  "required_gateway_benchmark_behavior": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "ignore_eos": true,
+    "n": 1,
+    "temperature": 0.0
+  },
+  "seed": 20261122,
+  "timestamp_utc": "2026-11-23T01:14:05.795856+00:00",
+  "topology": "tp4",
+  "trial": 1,
+  "warmup_requests": 8,
+  "workloads": {
+    "long_long": {
+      "arrival_rates": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "max_tokens": 500,
+      "prompt_tokens": 2048
+    },
+    "long_short": {
+      "arrival_rates": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        35,
+        45
+      ],
+      "max_tokens": 100,
+      "prompt_tokens": 2048
+    },
+    "short_long": {
+      "arrival_rates": [
+        3,
+        5,
+        8,
+        10,
+        12,
+        16
+      ],
+      "max_tokens": 500,
+      "prompt_tokens": 128
+    },
+    "short_short": {
+      "arrival_rates": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "max_tokens": 100,
+      "prompt_tokens": 128
+    }
+  }
+}

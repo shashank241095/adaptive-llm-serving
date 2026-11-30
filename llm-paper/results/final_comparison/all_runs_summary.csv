@@ -1,0 +1,9 @@
+timestamp_utc,policy,repetition,trace_name,duration_sec,requests,successful,rejected_429,failures,success_rate_pct,goodput_offer_window_rps,counted_switches,total_counted_switch_sec,final_topology
+2026-11-24T23:43:07.854336+00:00,static_best,1,focused_long_short_20,1800.0,36000,19265,16735,0,53.514,10.703,0,0,four_replicas
+2026-11-25T01:30:46.860439+00:00,greedy,1,focused_long_short_20,1800.0,36000,15761,13895,6344,43.781,8.756,1,311.216,four_replicas
+2026-11-25T02:10:39.866144+00:00,token_aware,1,focused_long_short_20,1800.0,36000,15578,13940,6482,43.272,8.654,1,334.282,four_replicas
+2026-11-25T02:51:07.667985+00:00,ours,1,focused_long_short_20,1800.0,36000,11887,17287,6826,33.019,6.604,1,363.972,four_replicas
+2026-11-25T03:23:25.590796+00:00,static_best,2,focused_long_short_20,1800.0,36000,19275,16725,0,53.542,10.708,0,0,four_replicas
+2026-11-25T04:02:42.989219+00:00,greedy,2,focused_long_short_20,1800.0,36000,15672,13980,6348,43.533,8.707,1,363.72,four_replicas
+2026-11-25T04:42:05.527834+00:00,token_aware,2,focused_long_short_20,1800.0,36000,15860,14204,5936,44.056,8.811,1,366.459,four_replicas
+2026-11-25T05:21:30.680778+00:00,ours,2,focused_long_short_20,1800.0,36000,11380,16836,7784,31.611,6.322,1,397.928,four_replicas

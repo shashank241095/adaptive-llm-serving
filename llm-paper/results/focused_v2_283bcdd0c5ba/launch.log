@@ -1,0 +1,55 @@
+CALIBRATION VERIFIED
+SMOKE PASS: two_tp2 830 switch= False
+SMOKE PASS: two_tp2 1730 switch= True
+SMOKE PASS: four_replicas 1730 switch= False
+ALL CONTROLLER SMOKE TESTS PASSED
+PROMPT POOL VERIFIED: 2048 tokens
+SETUP short ours two_tp2
+PREFLIGHT PASSED short ours
+RUNNING short ours 900
+observation 1/3: long_long 12.0 RPS
+observation 2/3: long_long 12.0 RPS
+observation 3/3: long_long 12.0 RPS
+DECISION short ours four_replicas STAY
+RESULT {"horizon": "short", "policy": "ours", "rep": 1, "duration_sec": 900, "initial_topology": "two_tp2", "final_topology": "two_tp2", "requests": 10800, "successful_within_window": 2357, "successful_including_drain": 2612, "rejected_429": 8188, "other_failures": 0, "invalid_tokens": 0, "offer_window_rps": 2.6189, "successful_per_offer_sec_including_drain": 2.9022, "wall_clock_sec": 958.236, "wall_clock_rps": 2.7258, "p95_success_latency_ms": 117507.488, "switch": false, "expected_switch": false, "decision_matches_prediction": true, "switch_elapsed_sec": 0.0, "observation_elapsed_sec": 70.57830884202849, "observed_rps": 12.0, "valid": true, "error": null}
+SETUP long static_current two_tp2
+PREFLIGHT PASSED long static_current
+RUNNING long static_current 1800
+observation 1/3: long_long 12.0 RPS
+observation 2/3: long_long 12.0 RPS
+observation 3/3: long_long 12.0 RPS
+DECISION long static_current two_tp2 STAY
+RESULT {"horizon": "long", "policy": "static_current", "rep": 1, "duration_sec": 1800, "initial_topology": "two_tp2", "final_topology": "two_tp2", "requests": 21600, "successful_within_window": 5006, "successful_including_drain": 5262, "rejected_429": 16338, "other_failures": 0, "invalid_tokens": 0, "offer_window_rps": 2.7811, "successful_per_offer_sec_including_drain": 2.9233, "wall_clock_sec": 1858.52, "wall_clock_rps": 2.8313, "p95_success_latency_ms": 111446.606, "switch": false, "expected_switch": false, "decision_matches_prediction": true, "switch_elapsed_sec": 0.0, "observation_elapsed_sec": 70.29632421396673, "observed_rps": 12.0, "valid": true, "error": null}
+SETUP short greedy two_tp2
+PREFLIGHT PASSED short greedy
+RUNNING short greedy 900
+observation 1/3: long_long 12.0 RPS
+observation 2/3: long_long 12.03 RPS
+observation 3/3: long_long 12.0 RPS
+DECISION short greedy four_replicas SWITCH
+RESULT {"horizon": "short", "policy": "greedy", "rep": 1, "duration_sec": 900, "initial_topology": "two_tp2", "final_topology": "four_replicas", "requests": 10800, "successful_within_window": 1421, "successful_including_drain": 1676, "rejected_429": 3078, "other_failures": 6046, "invalid_tokens": 0, "offer_window_rps": 1.5789, "successful_per_offer_sec_including_drain": 1.8622, "wall_clock_sec": 941.137, "wall_clock_rps": 1.7808, "p95_success_latency_ms": 59429.705, "switch": true, "expected_switch": true, "decision_matches_prediction": true, "switch_elapsed_sec": 486.193, "observation_elapsed_sec": 70.0905379030155, "observed_rps": 12.0, "valid": true, "error": null}
+SETUP short static_best four_replicas
+PREFLIGHT PASSED short static_best
+RUNNING short static_best 900
+observation 1/3: long_long 12.0 RPS
+observation 2/3: long_long 12.0 RPS
+observation 3/3: long_long 12.0 RPS
+DECISION short static_best four_replicas STAY
+RESULT {"horizon": "short", "policy": "static_best", "rep": 1, "duration_sec": 900, "initial_topology": "four_replicas", "final_topology": "four_replicas", "requests": 10800, "successful_within_window": 3853, "successful_including_drain": 4106, "rejected_429": 6694, "other_failures": 0, "invalid_tokens": 0, "offer_window_rps": 4.2811, "successful_per_offer_sec_including_drain": 4.5622, "wall_clock_sec": 941.95, "wall_clock_rps": 4.359, "p95_success_latency_ms": 59387.784, "switch": false, "expected_switch": false, "decision_matches_prediction": true, "switch_elapsed_sec": 0.0, "observation_elapsed_sec": 70.1449148550164, "observed_rps": 12.0, "valid": true, "error": null}
+SETUP long static_best four_replicas
+PREFLIGHT PASSED long static_best
+RUNNING long static_best 1800
+observation 1/3: long_long 12.0 RPS
+observation 2/3: long_long 12.0 RPS
+observation 3/3: long_long 12.0 RPS
+DECISION long static_best four_replicas STAY
+RESULT {"horizon": "long", "policy": "static_best", "rep": 1, "duration_sec": 1800, "initial_topology": "four_replicas", "final_topology": "four_replicas", "requests": 21600, "successful_within_window": 7809, "successful_including_drain": 8065, "rejected_429": 13535, "other_failures": 0, "invalid_tokens": 0, "offer_window_rps": 4.3383, "successful_per_offer_sec_including_drain": 4.4806, "wall_clock_sec": 1842.43, "wall_clock_rps": 4.3774, "p95_success_latency_ms": 59287.253, "switch": false, "expected_switch": false, "decision_matches_prediction": true, "switch_elapsed_sec": 0.0, "observation_elapsed_sec": 70.16557790001389, "observed_rps": 12.0, "valid": true, "error": null}
+SETUP long ours two_tp2
+PREFLIGHT PASSED long ours
+RUNNING long ours 1800
+observation 1/3: long_long 12.0 RPS
+observation 2/3: long_long 12.0 RPS
+observation 3/3: long_long 12.0 RPS
+DECISION long ours four_replicas SWITCH
+RESULT {"horizon": "long", "policy": "ours", "rep": 1, "duration_sec": 1800, "initial_topology": "two_tp2", "final_topology": "four_replicas", "requests": 21600, "successful_within_window": 6035, "successful_including_drain": 6289, "rejected_429": 11091, "other_failures": 4220, "invalid_tokens": 0, "offer_window_rps": 3.3528, "successful_per_offer_sec_including_drain": 3.4939, "wall_clock_sec": 1844.581, "wall_clock_rps": 3.4094, "p95_success_latency_ms": 58972.605, "switch": true, "expected_switch": true, "decision_matches_prediction": true, "switch_elapsed_sec": 369.366, "observation_elapsed_sec": 70.09877923992462, "observed_rps": 12.0, "valid": true, "error": null}
+ALL SIX FOCUSED RUNS COMPLETE

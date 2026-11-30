@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "kind": "conceptual_vector_diagram",
+  "source_sha256": {
+    "experiments/final_comparison/run_focused_v2.py": "aec4812fe4440753c432b9c253638c688a0643edcb8755c5faf81d0d319065f0",
+    "experiments/final_comparison/run_policy_trial.py": "47846f7a9e41b99823ce150156f238bb75db6103c97d489ff5ddf85d86aedf0e"
+  },
+  "notes": [
+    "Logical engine grouping; G0\u2013G3 are GPU indices. No physical interconnect speed or bandwidth implied.",
+    "Only four_replicas and two_tp2 were calibrated in the final focused protocol."
+  ]
+}

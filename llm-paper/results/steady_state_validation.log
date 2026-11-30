@@ -1,0 +1,21 @@
+Current topology: four_replicas
+Execution order: ['four_replicas', 'two_tp2']
+
+SETTING UP: four_replicas
+
+RUNNING: four_replicas short_short 60 RPS
+RESULT: {'topology': 'four_replicas', 'workload': 'short_short', 'arrival_rps': 60, 'duration_sec': 240, 'requests': 14400, 'successful': 9856, 'rejected_429': 4544, 'failures': 0, 'offer_rps': 41.067, 'drain_rps': 40.223, 'steady_rps': 40.517}
+
+RUNNING: four_replicas long_short 20 RPS
+RESULT: {'topology': 'four_replicas', 'workload': 'long_short', 'arrival_rps': 20, 'duration_sec': 240, 'requests': 4800, 'successful': 2695, 'rejected_429': 2105, 'failures': 0, 'offer_rps': 11.229, 'drain_rps': 10.551, 'steady_rps': 10.475}
+
+SETTING UP: two_tp2
+
+RUNNING: two_tp2 short_short 60 RPS
+RESULT: {'topology': 'two_tp2', 'workload': 'short_short', 'arrival_rps': 60, 'duration_sec': 240, 'requests': 14400, 'successful': 7459, 'rejected_429': 6941, 'failures': 0, 'offer_rps': 31.079, 'drain_rps': 30.343, 'steady_rps': 30.908}
+
+RUNNING: two_tp2 long_short 20 RPS
+RESULT: {'topology': 'two_tp2', 'workload': 'long_short', 'arrival_rps': 20, 'duration_sec': 240, 'requests': 4800, 'successful': 932, 'rejected_429': 3868, 'failures': 0, 'offer_rps': 3.883, 'drain_rps': 3.354, 'steady_rps': 3.792}
+
+VALIDATION COMPLETE
+Results: results/steady_state_validation/20261125_054430

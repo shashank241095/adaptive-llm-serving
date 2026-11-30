@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""Audit eight completed V1 runs; show both repetitions and unfavorable results."""
+from historical_common import *
+def main():
+    root,out=paths(__doc__); src=root/V1/'all_runs_summary.csv'; sr=read_csv(src); require(len(sr)==8,'Expected eight completed rows'); rows=[]
+    for r in sr:
+        policy=r['policy'];rep=integer(r['repetition']); base=root/V1/r['trace_name']/policy/f'rep_{rep:02d}'; raw=sorted(base.glob('phase_*_requests.csv'));require(len(raw)==2,f'{base}: need two raw phases');rr=[x for p in raw for x in read_csv(p)];n,ok,reject,fail=audit_counts(rr,[r[k] for k in ['requests','successful','rejected_429','failures']],base); duration=number(r['duration_sec']);require(abs(ok/duration-number(r['goodput_offer_window_rps']))<=.0011,'V1 rate mismatch');rows.append(dict(policy=policy,rep=rep,offered=n,successful_including_drain=ok,rejected_429=reject,failures=fail,success_per_offer_sec=ok/duration,switch_sec=number(r['total_counted_switch_sec']),raw_sha256=';'.join(sha(p) for p in raw)))
+    order=['static_best','greedy','token_aware','ours']; labels={'static_best':'Static-Best','greedy':'Greedy','token_aware':'Token-Aware proxy','ours':'V1'}; require({(r['policy'],r['rep']) for r in rows}=={(p,i) for p in order for i in (1,2)},'Missing V1 replication');require(sum(r['offered'] for r in rows)==288000,'Wrong V1 aggregate count');write_csv(out/'data/historical_v1_metrics.csv',rows);plt=plotting()
+    fig,ax=plt.subplots(figsize=(6.1,3.1),layout='constrained');colors=['#626262','#D55E00','#009E73','#0072B2'];avg=[]
+    for i,p in enumerate(order):
+        rr=[r for r in rows if r['policy']==p];v=[r['success_per_offer_sec'] for r in rr];avg.append(mean(v));ax.bar(i,mean(v),color=colors[i],alpha=.75,width=.65);ax.scatter([i-.1,i+.1],v,color='black',s=18,zorder=3,label='Individual repetitions' if i==0 else None)
+    ax.set_xticks(range(4),[labels[p] for p in order],fontsize=8);ax.set_ylabel('Successes incl. drain / offered s');ax.set_ylim(0,max(avg)*1.17);ax.legend(frameon=False);save_plot(fig,out,'historical_v1_performance');plt.close(fig)
+    fig,ax=plt.subplots(figsize=(6.2,3.3),layout='constrained'); bottom=[0.]*8;orderrows=sorted(rows,key=lambda r:(order.index(r['policy']),r['rep']))
+    for field,label,color in [('successful_including_drain','Successful','#0072B2'),('rejected_429','HTTP 429','#B3B3B3'),('failures','Other failures','#D55E00')]:
+        vals=[100*r[field]/r['offered'] for r in orderrows];ax.bar(range(8),vals,bottom=bottom,color=color,label=label);bottom=[a+b for a,b in zip(bottom,vals)]
+    ax.set_xticks(range(8),[labels[r['policy']].replace('Token-Aware proxy','Token proxy')+'\nR'+str(r['rep']) for r in orderrows],fontsize=7);ax.set_ylabel('Offered requests (%)');ax.set_ylim(0,100);ax.legend(frameon=False,ncol=3,loc='upper center',bbox_to_anchor=(.5,-.17));save_plot(fig,out,'historical_v1_outcomes');plt.close(fig)
+    table_tex(out/'tables/historical_v1.tex',['Policy','Rep. 1','Rep. 2','Mean'],[[labels[p],*[f"{next(r['success_per_offer_sec'] for r in rows if r['policy']==p and r['rep']==i):.3f}" for i in (1,2)],f'{avg[j]:.3f}'] for j,p in enumerate(order)]);report(out,'historical_v1',rows,['V1 counts include drain; not comparable directly to V2 fixed-window metric.','Two repetitions per policy; dots are observations, no inferential error bars.','Token-aware is a local proxy, not an implementation of a named external serving system.','Partial and failed attempts excluded from completed-run summary, retained in source.']);print('07 PASS: eight runs, 288000 offered requests')
+if __name__=='__main__':main()

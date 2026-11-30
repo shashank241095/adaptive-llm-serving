@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "source_files_rehashed": 345,
+  "source_changes": [],
+  "audits_checked": [
+    "focused_v2_audit",
+    "historical_characterization",
+    "historical_reconfiguration",
+    "hardware_variability",
+    "historical_v1",
+    "calibration_accuracy",
+    "architecture_system",
+    "architecture_gpu_topologies",
+    "architecture_v2_workflow",
+    "publication_tables",
+    "figure_polish"
+  ],
+  "candidate_figures": 20,
+  "outputs_hashed": 139,
+  "notes": [
+    "Checks originally inventoried regular files only; supplemental archive audit separate.",
+    "Checks output presence and hashes, not independent rerender equality.",
+    "Original empirical source untouched.",
+    "Conceptual and modeled figures are not measurements.",
+    "One repetition per final cell; exact horizon hint; non-exhaustive baseline matrix; measured switch durations differ."
+  ]
+}

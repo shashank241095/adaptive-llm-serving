@@ -1,0 +1,4 @@
+workload,arrival_rate_rps,two_tp2,four_replicas
+short_short,60,30.644,39.922
+short_long,16,8.167,8.456
+long_long,12,2.167,4.433

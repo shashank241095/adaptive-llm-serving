@@ -1,0 +1,23 @@
+
+========================================================================
+AUTO ADAPTIVE CONTROLLER
+========================================================================
+confirmation 1/3: four_replicas, short_short, 60.0 RPS
+confirmation 2/3: four_replicas, short_short, 60.0 RPS
+confirmation 3/3: four_replicas, short_short, 60.0 RPS
+
+------------------------------------------------------------------------
+Observed workload:       short_short
+Observed RPS:            60.0
+Current topology:        four_replicas
+Matched policy RPS:      60.0
+Target topology:         two_tp2
+Policy reason:           goodput_gain
+Switch cost:             417.88
+Goodput gain:            12.63
+Break-even:              1530.9000000000003
+Required duration:       1913.63
+Expected duration:       1200.0
+------------------------------------------------------------------------
+DECISION: STAY
+REASON: phase_too_short

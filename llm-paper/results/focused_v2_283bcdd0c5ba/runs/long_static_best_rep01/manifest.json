@@ -1,0 +1,16 @@
+{
+  "policy": "static_best",
+  "phase": {
+    "name": "long",
+    "workload": "long_long",
+    "rps": 12,
+    "duration_sec": 1800,
+    "expected_duration_sec": 1800,
+    "prompt_tokens": 2048,
+    "max_tokens": 500
+  },
+  "initial_topology": "four_replicas",
+  "duration_hint": "oracle_exact",
+  "rep": 1,
+  "safety_factor": 1.25
+}

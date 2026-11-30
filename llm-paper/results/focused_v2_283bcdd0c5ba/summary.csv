@@ -1,0 +1,7 @@
+horizon,policy,rep,duration_sec,initial_topology,final_topology,requests,successful_within_window,successful_including_drain,rejected_429,other_failures,invalid_tokens,offer_window_rps,successful_per_offer_sec_including_drain,wall_clock_sec,wall_clock_rps,p95_success_latency_ms,switch,expected_switch,decision_matches_prediction,switch_elapsed_sec,observation_elapsed_sec,observed_rps,valid,error
+short,ours,1,900,two_tp2,two_tp2,10800,2357,2612,8188,0,0,2.6189,2.9022,958.236,2.7258,117507.488,False,False,True,0.0,70.57830884202849,12.0,True,
+long,static_current,1,1800,two_tp2,two_tp2,21600,5006,5262,16338,0,0,2.7811,2.9233,1858.52,2.8313,111446.606,False,False,True,0.0,70.29632421396673,12.0,True,
+short,greedy,1,900,two_tp2,four_replicas,10800,1421,1676,3078,6046,0,1.5789,1.8622,941.137,1.7808,59429.705,True,True,True,486.193,70.0905379030155,12.0,True,
+short,static_best,1,900,four_replicas,four_replicas,10800,3853,4106,6694,0,0,4.2811,4.5622,941.95,4.359,59387.784,False,False,True,0.0,70.1449148550164,12.0,True,
+long,static_best,1,1800,four_replicas,four_replicas,21600,7809,8065,13535,0,0,4.3383,4.4806,1842.43,4.3774,59287.253,False,False,True,0.0,70.16557790001389,12.0,True,
+long,ours,1,1800,two_tp2,four_replicas,21600,6035,6289,11091,4220,0,3.3528,3.4939,1844.581,3.4094,58972.605,True,True,True,369.366,70.09877923992462,12.0,True,

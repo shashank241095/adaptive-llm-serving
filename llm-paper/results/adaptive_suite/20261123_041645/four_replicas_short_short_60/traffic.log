@@ -1,0 +1,25 @@
+Building exact 128-token prompt...
+Exact prompt ready: 128 tokens
+
+========================================================================
+WORKLOAD: short_short
+RPS: 60.0
+Duration: 650.0s
+Total offered requests: 39000
+========================================================================
+
+WORKLOAD COMPLETE
+{
+  "workload": "short_short",
+  "target_rps": 60.0,
+  "duration_sec": 650.0,
+  "start_epoch": 1795408135.5246537,
+  "total_requests": 39000,
+  "success_200": 15121,
+  "rejected_429": 2713,
+  "other_status": 21135,
+  "exceptions": 31,
+  "elapsed_sec": 653.662,
+  "p50_latency_ms": 4276.616,
+  "p95_latency_ms": 6295.087
+}

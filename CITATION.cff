@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these research artifacts, please cite the companion manuscript."
+title: "When Does Reconfiguration Pay Off? A Cost-Aware Study of Adaptive Parallelism in Distributed LLM Serving"
+type: dataset
+authors:
+  - family-names: Mishra
+    given-names: Shashank
+  - family-names: Mishra
+    given-names: Shweta
+preferred-citation:
+  type: unpublished
+  title: "When Does Reconfiguration Pay Off? A Cost-Aware Study of Adaptive Parallelism in Distributed LLM Serving"
+  authors:
+    - family-names: Mishra
+      given-names: Shashank
+    - family-names: Mishra
+      given-names: Shweta
+  year: 2026

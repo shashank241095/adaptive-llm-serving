@@ -1,0 +1,8 @@
+{
+  "current": "four_replicas",
+  "candidate": "four_replicas",
+  "switch": false,
+  "observation_elapsed_sec": 70.1449148550164,
+  "observed_rps": 12.0,
+  "metadata": {}
+}

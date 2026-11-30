@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "rows": 75,
+  "notes": [
+    "Historical first allocation only; single trial per cell.",
+    "Drain-adjusted throughput includes drain in elapsed time; not steady-state capacity.",
+    "P95 from archived summary; request counts independently reconciled."
+  ]
+}

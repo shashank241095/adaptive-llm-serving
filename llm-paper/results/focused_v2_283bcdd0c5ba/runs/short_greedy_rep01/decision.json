@@ -1,0 +1,8 @@
+{
+  "current": "two_tp2",
+  "candidate": "four_replicas",
+  "switch": true,
+  "observation_elapsed_sec": 70.0905379030155,
+  "observed_rps": 12.0,
+  "metadata": {}
+}

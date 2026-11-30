@@ -1,0 +1,54 @@
+
+========================================================================
+AUTO ADAPTIVE CONTROLLER
+========================================================================
+confirmation 1/3: four_replicas, short_short, 60.0 RPS
+confirmation 2/3: four_replicas, short_short, 60.0 RPS
+confirmation 3/3: four_replicas, short_short, 60.0 RPS
+
+------------------------------------------------------------------------
+Observed workload:       short_short
+Observed RPS:            60.0
+Current topology:        four_replicas
+Matched policy RPS:      60.0
+Target topology:         two_tp2
+Policy reason:           goodput_gain
+Switch cost:             417.88
+Goodput gain:            12.63
+Break-even:              1530.9000000000003
+Required duration:       1913.63
+Expected duration:       2400.0
+------------------------------------------------------------------------
+DECISION: SWITCH -> two_tp2
+REASON: goodput_gain
+
+EXECUTING REAL SWITCH...
+
+========================================================================
+RUNTIME TOPOLOGY SWITCH
+========================================================================
+Expected current: four_replicas
+Detected current: four_replicas
+Target: two_tp2
+
+SWITCHING: four_replicas -> two_tp2
+Waiting for target model health...
+Waiting for gateway topology state...
+
+========================================================================
+SWITCH COMPLETE
+========================================================================
+timestamp: 2026-11-23T05:30:37.596709
+from_topology: four_replicas
+to_topology: two_tp2
+shutdown_sec: 1.232
+launch_dispatch_sec: 0.031
+model_health_sec: 400.996
+direct_inference_sec: 0.893
+direct_service_ready_sec: 403.153
+gateway_topology_ready_sec: 405.61
+gateway_inference_sec: 0.756
+total_switch_sec: 406.367
+success: True
+
+AUTO SWITCH SUCCESSFUL

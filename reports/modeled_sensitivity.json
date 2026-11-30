@@ -1,0 +1,25 @@
+{
+  "data_kind": "deterministic_model_not_measurement",
+  "current_rps": 2.167,
+  "target_rps": 4.433,
+  "frozen_cost_sec": 545.0166673820931,
+  "safety_factor": 1.25,
+  "observer_approx_sec": 70.0,
+  "economic_break_even_remaining_sec": 1066.2219269659395,
+  "v2_threshold_remaining_sec": 1332.7774087074242,
+  "economic_break_even_total_sec": 1136.2219269659395,
+  "v2_threshold_total_sec": 1402.7774087074242,
+  "assumptions": [
+    "Constant completion rates",
+    "Zero service during reconfiguration",
+    "No warmup or drain modeling",
+    "One change from Two TP2 to Four Replicas",
+    "Prediction-error grid changes estimates only; actual capacity fixed",
+    "Regret relative to best stay/switch action with same initial topology"
+  ],
+  "source_sha256": {
+    "calibration.json": "2d55962a6d47612fefbf7300fbd2447f0bf5ba1bfdec73c7260c2d7cb815eee7",
+    "protocol.json": "ba32e5920af8e24ae2f2538c4aca39a7fa7d76a00010d12f6bf253afc61e74f6",
+    "modeled_predictions.csv": "c7a7aefb05a3c5404816567be5e1c03e1745646e4023b852df15b087c4710586"
+  }
+}

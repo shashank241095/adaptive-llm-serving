@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "notes": [
+    "Original exports retained.",
+    "Exact model threshold with open stay endpoint and closed switch endpoint; no interpolation across discontinuity.",
+    "Historical charts unchanged numerically."
+  ]
+}

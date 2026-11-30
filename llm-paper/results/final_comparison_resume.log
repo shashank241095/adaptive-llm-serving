@@ -1,0 +1,817 @@
+=== FINAL COMPARISON PREFLIGHT ===
+Python syntax: OK
+Required files: OK
+4 GPUs: OK
+Gateway: OK
+=== PREFLIGHT COMPLETE ===
+===== RUN 2/12: run_02_greedy_rep1.sh =====
+SETUP -> tp4
+
+######################################################################
+greedy rep 1 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 19.86 RPS
+observation 2/3: long_short 19.91 RPS
+observation 3/3: long_short 19.93 RPS
+{
+  "timestamp_utc": "2026-11-25T01:00:35.266725+00:00",
+  "policy": "greedy",
+  "repetition": 1,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 19.93,
+  "current_topology": "tp4",
+  "target_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "expected_duration_sec": 600,
+  "matched_rps": 20.0
+}
+{
+  "timestamp_utc": "2026-11-25T01:10:30.735121+00:00",
+  "policy": "greedy",
+  "repetition": 1,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 600,
+  "expected_duration_sec": 600,
+  "start_topology": "tp4",
+  "final_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "switch_sec": 311.216,
+  "requests": 12000,
+  "successful": 2975,
+  "rejected_429": 2681,
+  "failures": 6344,
+  "success_rate_pct": 24.792,
+  "goodput_offer_window_rps": 4.958,
+  "p50_ms": 23970.876,
+  "p95_ms": 28376.47,
+  "p99_ms": 32317.459
+}
+
+######################################################################
+greedy rep 1 phase 2 long_phase_1200
+######################################################################
+observation 1/3: long_short 20.0 RPS
+observation 2/3: long_short 20.01 RPS
+observation 3/3: long_short 20.0 RPS
+{
+  "timestamp_utc": "2026-11-25T01:11:26.256010+00:00",
+  "policy": "greedy",
+  "repetition": 1,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "observed_rps": 20.0,
+  "current_topology": "four_replicas",
+  "target_topology": "four_replicas",
+  "decision": "STAY already_best",
+  "expected_duration_sec": 1200,
+  "matched_rps": 20.0
+}
+{
+  "timestamp_utc": "2026-11-25T01:30:46.827097+00:00",
+  "policy": "greedy",
+  "repetition": 1,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 1200,
+  "expected_duration_sec": 1200,
+  "start_topology": "four_replicas",
+  "final_topology": "four_replicas",
+  "decision": "STAY already_best",
+  "switch_sec": 0.0,
+  "requests": 24000,
+  "successful": 12786,
+  "rejected_429": 11214,
+  "failures": 0,
+  "success_rate_pct": 53.275,
+  "goodput_offer_window_rps": 10.655,
+  "p50_ms": 24032.159,
+  "p95_ms": 25841.954,
+  "p99_ms": 25976.85
+}
+
+COMPLETE
+{
+  "timestamp_utc": "2026-11-25T01:30:46.860439+00:00",
+  "policy": "greedy",
+  "repetition": 1,
+  "trace_name": "focused_long_short_20",
+  "duration_sec": 1800.0,
+  "requests": 36000,
+  "successful": 15761,
+  "rejected_429": 13895,
+  "failures": 6344,
+  "success_rate_pct": 43.781,
+  "goodput_offer_window_rps": 8.756,
+  "counted_switches": 1,
+  "total_counted_switch_sec": 311.216,
+  "final_topology": "four_replicas"
+}
+===== COMPLETE 2/12 =====
+===== RUN 3/12: run_03_token_aware_rep1.sh =====
+SETUP -> tp4
+
+######################################################################
+token_aware rep 1 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 19.82 RPS
+observation 2/3: long_short 19.88 RPS
+observation 3/3: long_short 19.91 RPS
+{
+  "timestamp_utc": "2026-11-25T01:40:28.295148+00:00",
+  "policy": "token_aware",
+  "repetition": 1,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 19.91,
+  "current_topology": "tp4",
+  "target_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "expected_duration_sec": 600,
+  "token_pressure_per_sec": 42766.68,
+  "threshold_low_medium": 3850.0,
+  "threshold_medium_high": 31398.0,
+  "calibration_accuracy": 0.88
+}
+{
+  "timestamp_utc": "2026-11-25T01:50:23.898266+00:00",
+  "policy": "token_aware",
+  "repetition": 1,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 600,
+  "expected_duration_sec": 600,
+  "start_topology": "tp4",
+  "final_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "switch_sec": 334.282,
+  "requests": 12000,
+  "successful": 2791,
+  "rejected_429": 2727,
+  "failures": 6482,
+  "success_rate_pct": 23.258,
+  "goodput_offer_window_rps": 4.652,
+  "p50_ms": 23222.613,
+  "p95_ms": 42019.335,
+  "p99_ms": 49110.176
+}
+
+######################################################################
+token_aware rep 1 phase 2 long_phase_1200
+######################################################################
+observation 1/3: long_short 20.01 RPS
+observation 2/3: long_short 20.01 RPS
+observation 3/3: long_short 20.01 RPS
+{
+  "timestamp_utc": "2026-11-25T01:51:19.594995+00:00",
+  "policy": "token_aware",
+  "repetition": 1,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "observed_rps": 20.01,
+  "current_topology": "four_replicas",
+  "target_topology": "four_replicas",
+  "decision": "STAY token_regime",
+  "expected_duration_sec": 1200,
+  "token_pressure_per_sec": 42981.48,
+  "threshold_low_medium": 3850.0,
+  "threshold_medium_high": 31398.0,
+  "calibration_accuracy": 0.88
+}
+{
+  "timestamp_utc": "2026-11-25T02:10:39.806492+00:00",
+  "policy": "token_aware",
+  "repetition": 1,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 1200,
+  "expected_duration_sec": 1200,
+  "start_topology": "four_replicas",
+  "final_topology": "four_replicas",
+  "decision": "STAY token_regime",
+  "switch_sec": 0.0,
+  "requests": 24000,
+  "successful": 12787,
+  "rejected_429": 11213,
+  "failures": 0,
+  "success_rate_pct": 53.279,
+  "goodput_offer_window_rps": 10.656,
+  "p50_ms": 24068.634,
+  "p95_ms": 25834.539,
+  "p99_ms": 25976.863
+}
+
+COMPLETE
+{
+  "timestamp_utc": "2026-11-25T02:10:39.866144+00:00",
+  "policy": "token_aware",
+  "repetition": 1,
+  "trace_name": "focused_long_short_20",
+  "duration_sec": 1800.0,
+  "requests": 36000,
+  "successful": 15578,
+  "rejected_429": 13940,
+  "failures": 6482,
+  "success_rate_pct": 43.272,
+  "goodput_offer_window_rps": 8.654,
+  "counted_switches": 1,
+  "total_counted_switch_sec": 334.282,
+  "final_topology": "four_replicas"
+}
+===== COMPLETE 3/12 =====
+===== RUN 4/12: run_04_ours_rep1.sh =====
+SETUP -> tp4
+
+######################################################################
+ours rep 1 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 19.73 RPS
+observation 2/3: long_short 19.82 RPS
+observation 3/3: long_short 19.86 RPS
+{
+  "timestamp_utc": "2026-11-25T02:20:35.262021+00:00",
+  "policy": "ours",
+  "repetition": 1,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 19.86,
+  "current_topology": "tp4",
+  "target_topology": "four_replicas",
+  "decision": "STAY cost_aware",
+  "expected_duration_sec": 600,
+  "matched_rps": 20.0,
+  "policy_reason": "goodput_gain",
+  "profiled_switch_cost_sec": 273.906,
+  "effective_switch_cost_sec": 342.975,
+  "break_even_sec": 732.1147510459792,
+  "required_duration_sec": 915.143438807474
+}
+{
+  "timestamp_utc": "2026-11-25T02:30:51.740159+00:00",
+  "policy": "ours",
+  "repetition": 1,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 600,
+  "expected_duration_sec": 600,
+  "start_topology": "tp4",
+  "final_topology": "tp4",
+  "decision": "STAY cost_aware",
+  "switch_sec": 0.0,
+  "requests": 12000,
+  "successful": 2933,
+  "rejected_429": 9067,
+  "failures": 0,
+  "success_rate_pct": 24.442,
+  "goodput_offer_window_rps": 4.888,
+  "p50_ms": 55511.617,
+  "p95_ms": 55733.541,
+  "p99_ms": 56264.778
+}
+
+######################################################################
+ours rep 1 phase 2 long_phase_1200
+######################################################################
+observation 1/3: long_short 20.01 RPS
+observation 2/3: long_short 20.01 RPS
+observation 3/3: long_short 20.01 RPS
+{
+  "timestamp_utc": "2026-11-25T02:31:27.137647+00:00",
+  "policy": "ours",
+  "repetition": 1,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "observed_rps": 20.01,
+  "current_topology": "tp4",
+  "target_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "expected_duration_sec": 1200,
+  "matched_rps": 20.0,
+  "policy_reason": "goodput_gain",
+  "profiled_switch_cost_sec": 273.906,
+  "effective_switch_cost_sec": 342.975,
+  "break_even_sec": 732.1147510459792,
+  "required_duration_sec": 915.143438807474
+}
+Gateway busy (429), retry 1
+{
+  "timestamp_utc": "2026-11-25T02:51:07.638750+00:00",
+  "policy": "ours",
+  "repetition": 1,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 1200,
+  "expected_duration_sec": 1200,
+  "start_topology": "tp4",
+  "final_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "switch_sec": 363.972,
+  "requests": 24000,
+  "successful": 8954,
+  "rejected_429": 8220,
+  "failures": 6826,
+  "success_rate_pct": 37.308,
+  "goodput_offer_window_rps": 7.462,
+  "p50_ms": 24027.783,
+  "p95_ms": 25663.065,
+  "p99_ms": 29504.609
+}
+
+COMPLETE
+{
+  "timestamp_utc": "2026-11-25T02:51:07.667985+00:00",
+  "policy": "ours",
+  "repetition": 1,
+  "trace_name": "focused_long_short_20",
+  "duration_sec": 1800.0,
+  "requests": 36000,
+  "successful": 11887,
+  "rejected_429": 17287,
+  "failures": 6826,
+  "success_rate_pct": 33.019,
+  "goodput_offer_window_rps": 6.604,
+  "counted_switches": 1,
+  "total_counted_switch_sec": 363.972,
+  "final_topology": "four_replicas"
+}
+===== COMPLETE 4/12 =====
+===== RUN 5/12: run_05_static_best_rep2.sh =====
+SETUP -> four_replicas
+
+######################################################################
+static_best rep 2 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 20.19 RPS
+observation 2/3: long_short 20.14 RPS
+observation 3/3: long_short 20.11 RPS
+{
+  "timestamp_utc": "2026-11-25T02:53:19.539148+00:00",
+  "policy": "static_best",
+  "repetition": 2,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 20.11,
+  "current_topology": "four_replicas",
+  "target_topology": "four_replicas",
+  "decision": "STAY static_best=four_replicas",
+  "expected_duration_sec": 600
+}
+{
+  "timestamp_utc": "2026-11-25T03:03:09.767536+00:00",
+  "policy": "static_best",
+  "repetition": 2,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 600,
+  "expected_duration_sec": 600,
+  "start_topology": "four_replicas",
+  "final_topology": "four_replicas",
+  "decision": "STAY static_best=four_replicas",
+  "switch_sec": 0.0,
+  "requests": 12000,
+  "successful": 6485,
+  "rejected_429": 5515,
+  "failures": 0,
+  "success_rate_pct": 54.042,
+  "goodput_offer_window_rps": 10.808,
+  "p50_ms": 23954.731,
+  "p95_ms": 25589.399,
+  "p99_ms": 25800.09
+}
+
+######################################################################
+static_best rep 2 phase 2 long_phase_1200
+######################################################################
+observation 1/3: long_short 20.01 RPS
+observation 2/3: long_short 20.01 RPS
+observation 3/3: long_short 20.01 RPS
+{
+  "timestamp_utc": "2026-11-25T03:04:05.340660+00:00",
+  "policy": "static_best",
+  "repetition": 2,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "observed_rps": 20.01,
+  "current_topology": "four_replicas",
+  "target_topology": "four_replicas",
+  "decision": "STAY static_best=four_replicas",
+  "expected_duration_sec": 1200
+}
+{
+  "timestamp_utc": "2026-11-25T03:23:25.575979+00:00",
+  "policy": "static_best",
+  "repetition": 2,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 1200,
+  "expected_duration_sec": 1200,
+  "start_topology": "four_replicas",
+  "final_topology": "four_replicas",
+  "decision": "STAY static_best=four_replicas",
+  "switch_sec": 0.0,
+  "requests": 24000,
+  "successful": 12790,
+  "rejected_429": 11210,
+  "failures": 0,
+  "success_rate_pct": 53.292,
+  "goodput_offer_window_rps": 10.658,
+  "p50_ms": 24017.271,
+  "p95_ms": 25584.016,
+  "p99_ms": 25810.636
+}
+
+COMPLETE
+{
+  "timestamp_utc": "2026-11-25T03:23:25.590796+00:00",
+  "policy": "static_best",
+  "repetition": 2,
+  "trace_name": "focused_long_short_20",
+  "duration_sec": 1800.0,
+  "requests": 36000,
+  "successful": 19275,
+  "rejected_429": 16725,
+  "failures": 0,
+  "success_rate_pct": 53.542,
+  "goodput_offer_window_rps": 10.708,
+  "counted_switches": 0,
+  "total_counted_switch_sec": 0,
+  "final_topology": "four_replicas"
+}
+===== COMPLETE 5/12 =====
+===== RUN 6/12: run_06_greedy_rep2.sh =====
+SETUP -> tp4
+
+######################################################################
+greedy rep 2 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 19.82 RPS
+observation 2/3: long_short 19.88 RPS
+observation 3/3: long_short 19.91 RPS
+{
+  "timestamp_utc": "2026-11-25T03:32:31.486351+00:00",
+  "policy": "greedy",
+  "repetition": 2,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 19.91,
+  "current_topology": "tp4",
+  "target_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "expected_duration_sec": 600,
+  "matched_rps": 20.0
+}
+Gateway busy (429), retry 1
+Gateway busy (429), retry 2
+Gateway busy (429), retry 3
+{
+  "timestamp_utc": "2026-11-25T03:42:27.003036+00:00",
+  "policy": "greedy",
+  "repetition": 2,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 600,
+  "expected_duration_sec": 600,
+  "start_topology": "tp4",
+  "final_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "switch_sec": 363.72,
+  "requests": 12000,
+  "successful": 2877,
+  "rejected_429": 2775,
+  "failures": 6348,
+  "success_rate_pct": 23.975,
+  "goodput_offer_window_rps": 4.795,
+  "p50_ms": 23507.843,
+  "p95_ms": 40818.242,
+  "p99_ms": 47971.912
+}
+
+######################################################################
+greedy rep 2 phase 2 long_phase_1200
+######################################################################
+observation 1/3: long_short 20.01 RPS
+observation 2/3: long_short 20.01 RPS
+observation 3/3: long_short 20.01 RPS
+{
+  "timestamp_utc": "2026-11-25T03:43:22.624707+00:00",
+  "policy": "greedy",
+  "repetition": 2,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "observed_rps": 20.01,
+  "current_topology": "four_replicas",
+  "target_topology": "four_replicas",
+  "decision": "STAY already_best",
+  "expected_duration_sec": 1200,
+  "matched_rps": 20.0
+}
+{
+  "timestamp_utc": "2026-11-25T04:02:42.953995+00:00",
+  "policy": "greedy",
+  "repetition": 2,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 1200,
+  "expected_duration_sec": 1200,
+  "start_topology": "four_replicas",
+  "final_topology": "four_replicas",
+  "decision": "STAY already_best",
+  "switch_sec": 0.0,
+  "requests": 24000,
+  "successful": 12795,
+  "rejected_429": 11205,
+  "failures": 0,
+  "success_rate_pct": 53.312,
+  "goodput_offer_window_rps": 10.662,
+  "p50_ms": 24010.299,
+  "p95_ms": 25584.175,
+  "p99_ms": 25808.417
+}
+
+COMPLETE
+{
+  "timestamp_utc": "2026-11-25T04:02:42.989219+00:00",
+  "policy": "greedy",
+  "repetition": 2,
+  "trace_name": "focused_long_short_20",
+  "duration_sec": 1800.0,
+  "requests": 36000,
+  "successful": 15672,
+  "rejected_429": 13980,
+  "failures": 6348,
+  "success_rate_pct": 43.533,
+  "goodput_offer_window_rps": 8.707,
+  "counted_switches": 1,
+  "total_counted_switch_sec": 363.72,
+  "final_topology": "four_replicas"
+}
+===== COMPLETE 6/12 =====
+===== RUN 7/12: run_07_token_aware_rep2.sh =====
+SETUP -> tp4
+
+######################################################################
+token_aware rep 2 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 19.84 RPS
+observation 2/3: long_short 19.89 RPS
+observation 3/3: long_short 19.92 RPS
+{
+  "timestamp_utc": "2026-11-25T04:11:53.823266+00:00",
+  "policy": "token_aware",
+  "repetition": 2,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 19.92,
+  "current_topology": "tp4",
+  "target_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "expected_duration_sec": 600,
+  "token_pressure_per_sec": 42788.16,
+  "threshold_low_medium": 3850.0,
+  "threshold_medium_high": 31398.0,
+  "calibration_accuracy": 0.88
+}
+Gateway busy (429), retry 1
+Gateway busy (429), retry 2
+Gateway busy (429), retry 3
+Gateway busy (429), retry 4
+Gateway busy (429), retry 5
+Gateway busy (429), retry 6
+{
+  "timestamp_utc": "2026-11-25T04:21:49.395467+00:00",
+  "policy": "token_aware",
+  "repetition": 2,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 600,
+  "expected_duration_sec": 600,
+  "start_topology": "tp4",
+  "final_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "switch_sec": 366.459,
+  "requests": 12000,
+  "successful": 3070,
+  "rejected_429": 2994,
+  "failures": 5936,
+  "success_rate_pct": 25.583,
+  "goodput_offer_window_rps": 5.117,
+  "p50_ms": 23582.918,
+  "p95_ms": 40292.241,
+  "p99_ms": 49054.926
+}
+
+######################################################################
+token_aware rep 2 phase 2 long_phase_1200
+######################################################################
+observation 1/3: long_short 20.0 RPS
+observation 2/3: long_short 20.0 RPS
+observation 3/3: long_short 20.0 RPS
+{
+  "timestamp_utc": "2026-11-25T04:22:44.979892+00:00",
+  "policy": "token_aware",
+  "repetition": 2,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "observed_rps": 20.0,
+  "current_topology": "four_replicas",
+  "target_topology": "four_replicas",
+  "decision": "STAY token_regime",
+  "expected_duration_sec": 1200,
+  "token_pressure_per_sec": 42960.0,
+  "threshold_low_medium": 3850.0,
+  "threshold_medium_high": 31398.0,
+  "calibration_accuracy": 0.88
+}
+{
+  "timestamp_utc": "2026-11-25T04:42:05.476321+00:00",
+  "policy": "token_aware",
+  "repetition": 2,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 1200,
+  "expected_duration_sec": 1200,
+  "start_topology": "four_replicas",
+  "final_topology": "four_replicas",
+  "decision": "STAY token_regime",
+  "switch_sec": 0.0,
+  "requests": 24000,
+  "successful": 12790,
+  "rejected_429": 11210,
+  "failures": 0,
+  "success_rate_pct": 53.292,
+  "goodput_offer_window_rps": 10.658,
+  "p50_ms": 24024.43,
+  "p95_ms": 25614.114,
+  "p99_ms": 25858.927
+}
+
+COMPLETE
+{
+  "timestamp_utc": "2026-11-25T04:42:05.527834+00:00",
+  "policy": "token_aware",
+  "repetition": 2,
+  "trace_name": "focused_long_short_20",
+  "duration_sec": 1800.0,
+  "requests": 36000,
+  "successful": 15860,
+  "rejected_429": 14204,
+  "failures": 5936,
+  "success_rate_pct": 44.056,
+  "goodput_offer_window_rps": 8.811,
+  "counted_switches": 1,
+  "total_counted_switch_sec": 366.459,
+  "final_topology": "four_replicas"
+}
+===== COMPLETE 7/12 =====
+===== RUN 8/12: run_08_ours_rep2.sh =====
+SETUP -> tp4
+
+######################################################################
+ours rep 2 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 19.87 RPS
+observation 2/3: long_short 19.91 RPS
+observation 3/3: long_short 19.93 RPS
+{
+  "timestamp_utc": "2026-11-25T04:50:58.078711+00:00",
+  "policy": "ours",
+  "repetition": 2,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 19.93,
+  "current_topology": "tp4",
+  "target_topology": "four_replicas",
+  "decision": "STAY cost_aware",
+  "expected_duration_sec": 600,
+  "matched_rps": 20.0,
+  "policy_reason": "goodput_gain",
+  "profiled_switch_cost_sec": 273.906,
+  "effective_switch_cost_sec": 342.975,
+  "break_even_sec": 732.1147510459792,
+  "required_duration_sec": 915.143438807474
+}
+{
+  "timestamp_utc": "2026-11-25T05:01:14.697857+00:00",
+  "policy": "ours",
+  "repetition": 2,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 600,
+  "expected_duration_sec": 600,
+  "start_topology": "tp4",
+  "final_topology": "tp4",
+  "decision": "STAY cost_aware",
+  "switch_sec": 0.0,
+  "requests": 12000,
+  "successful": 2939,
+  "rejected_429": 9061,
+  "failures": 0,
+  "success_rate_pct": 24.492,
+  "goodput_offer_window_rps": 4.898,
+  "p50_ms": 55420.683,
+  "p95_ms": 55645.437,
+  "p99_ms": 55967.723
+}
+
+######################################################################
+ours rep 2 phase 2 long_phase_1200
+######################################################################
+observation 1/3: long_short 20.01 RPS
+observation 2/3: long_short 20.01 RPS
+observation 3/3: long_short 20.01 RPS
+{
+  "timestamp_utc": "2026-11-25T05:01:50.095867+00:00",
+  "policy": "ours",
+  "repetition": 2,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "observed_rps": 20.01,
+  "current_topology": "tp4",
+  "target_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "expected_duration_sec": 1200,
+  "matched_rps": 20.0,
+  "policy_reason": "goodput_gain",
+  "profiled_switch_cost_sec": 273.906,
+  "effective_switch_cost_sec": 342.975,
+  "break_even_sec": 732.1147510459792,
+  "required_duration_sec": 915.143438807474
+}
+{
+  "timestamp_utc": "2026-11-25T05:21:30.608257+00:00",
+  "policy": "ours",
+  "repetition": 2,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 1200,
+  "expected_duration_sec": 1200,
+  "start_topology": "tp4",
+  "final_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "switch_sec": 397.928,
+  "requests": 24000,
+  "successful": 8441,
+  "rejected_429": 7775,
+  "failures": 7784,
+  "success_rate_pct": 35.171,
+  "goodput_offer_window_rps": 7.034,
+  "p50_ms": 24099.399,
+  "p95_ms": 25822.573,
+  "p99_ms": 29883.51
+}
+
+COMPLETE
+{
+  "timestamp_utc": "2026-11-25T05:21:30.680778+00:00",
+  "policy": "ours",
+  "repetition": 2,
+  "trace_name": "focused_long_short_20",
+  "duration_sec": 1800.0,
+  "requests": 36000,
+  "successful": 11380,
+  "rejected_429": 16836,
+  "failures": 7784,
+  "success_rate_pct": 31.611,
+  "goodput_offer_window_rps": 6.322,
+  "counted_switches": 1,
+  "total_counted_switch_sec": 397.928,
+  "final_topology": "four_replicas"
+}
+===== COMPLETE 8/12 =====
+===== RUN 9/12: run_09_static_best_rep3.sh =====
+SETUP -> four_replicas
+
+######################################################################
+static_best rep 3 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 20.33 RPS
+observation 2/3: long_short 20.24 RPS
+observation 3/3: long_short 20.19 RPS
+{
+  "timestamp_utc": "2026-11-25T05:23:25.633001+00:00",
+  "policy": "static_best",
+  "repetition": 3,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 20.19,
+  "current_topology": "four_replicas",
+  "target_topology": "four_replicas",
+  "decision": "STAY static_best=four_replicas",
+  "expected_duration_sec": 600
+}
+Terminated

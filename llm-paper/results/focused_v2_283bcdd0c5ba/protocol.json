@@ -1,0 +1,49 @@
+{
+  "plan": [
+    [
+      "short",
+      "ours"
+    ],
+    [
+      "long",
+      "static_current"
+    ],
+    [
+      "short",
+      "greedy"
+    ],
+    [
+      "short",
+      "static_best"
+    ],
+    [
+      "long",
+      "static_best"
+    ],
+    [
+      "long",
+      "ours"
+    ]
+  ],
+  "duration_sec": {
+    "short": 900,
+    "long": 1800
+  },
+  "offered_rps": 12,
+  "prompt_tokens": 2048,
+  "output_tokens": 500,
+  "observation_confirmations": 3,
+  "observation_interval_sec": 5,
+  "observation_timeout_sec": 120,
+  "safety_factor": 1.25,
+  "calibration_topologies": [
+    "four_replicas",
+    "two_tp2"
+  ],
+  "runner_sha256": "578fc1e232c1002cdf9f5dd8d436d6cf094f9798d2a7c663d71529876d440c80",
+  "harness_sha256": "aec4812fe4440753c432b9c253638c688a0643edcb8755c5faf81d0d319065f0",
+  "static_best": "preconfigured oracle; setup cost excluded",
+  "static_current": "same deployed starting topology as adaptive policies",
+  "duration_hint": "exact phase duration supplied to V2",
+  "notes": "Focused selected scenario validation, one repetition per cell, not a full factorial comparison. No TP4 or token-aware proxy live in this protocol."
+}

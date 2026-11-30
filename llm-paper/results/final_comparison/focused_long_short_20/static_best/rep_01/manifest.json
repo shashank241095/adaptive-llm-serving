@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-11-24T23:06:01.844078+00:00",
+  "policy": "static_best",
+  "repetition": 1,
+  "trace": {
+    "trace_name": "focused_long_short_20",
+    "initial_topology": "tp4",
+    "phases": [
+      {
+        "name": "short_phase_600",
+        "workload": "long_short",
+        "rps": 20,
+        "duration_sec": 600,
+        "expected_duration_sec": 600
+      },
+      {
+        "name": "long_phase_1200",
+        "workload": "long_short",
+        "rps": 20,
+        "duration_sec": 1200,
+        "expected_duration_sec": 1200
+      }
+    ]
+  },
+  "static_best_topology": "four_replicas",
+  "static_scores": {
+    "four_replicas": 29340.0,
+    "two_tp2": 24966.0,
+    "tp4": 19980.0
+  },
+  "token_thresholds": {
+    "low_medium": 3850.0,
+    "medium_high": 31398.0,
+    "calibration_accuracy": 0.88
+  },
+  "safety_factor": 1.25
+}

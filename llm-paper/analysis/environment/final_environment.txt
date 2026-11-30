@@ -1,0 +1,64 @@
+=== DATE ===
+2026-11-22T21:12:41+00:00
+
+=== GPU ===
+Sun Nov 22 21:12:41 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.112.07             Driver Version: 595.112.07     CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX PRO 4500 Blac...    On  |   00000000:07:00.0 Off |                    0 |
+| N/A   28C    P8             17W /  165W |       0MiB /  32623MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA RTX PRO 4500 Blac...    On  |   00000000:75:00.0 Off |                    0 |
+| N/A   28C    P8             16W /  165W |       0MiB /  32623MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA RTX PRO 4500 Blac...    On  |   00000000:85:00.0 Off |                    0 |
+| N/A   28C    P8             17W /  165W |       0MiB /  32623MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA RTX PRO 4500 Blac...    On  |   00000000:F4:00.0 Off |                    0 |
+| N/A   29C    P8             16W /  165W |       0MiB /  32623MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+=== TOPOLOGY ===
+	[4mGPU0	GPU1	GPU2	GPU3	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	NODE	SYS	SYS	0-31,64-95	0		N/A
+GPU1	NODE	 X 	SYS	SYS	0-31,64-95	0		N/A
+GPU2	SYS	SYS	 X 	NODE	32-63,96-127	1		N/A
+GPU3	SYS	SYS	NODE	 X 	32-63,96-127	1		N/A
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+=== SOFTWARE ===
+vLLM: 0.30.0
+Torch: 2.13.0+cu129
+CUDA: 12.9
+NCCL: (2, 29, 7)
+GPUs: 4
+0 NVIDIA RTX PRO 4500 Blackwell Server Edition
+1 NVIDIA RTX PRO 4500 Blackwell Server Edition
+2 NVIDIA RTX PRO 4500 Blackwell Server Edition
+3 NVIDIA RTX PRO 4500 Blackwell Server Edition

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "rows": 4,
+  "notes": [
+    "Only no-switch live runs used for equivalent-window comparison.",
+    "Last 300 s is descriptive, not equivalent to initial calibration window.",
+    "Frozen calibration never modified."
+  ]
+}

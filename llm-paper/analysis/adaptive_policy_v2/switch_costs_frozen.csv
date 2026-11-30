@@ -1,0 +1,7 @@
+from_topology,to_topology,effective_switch_sec
+four_replicas,tp4,467.517
+four_replicas,two_tp2,417.88
+tp4,four_replicas,397.928
+tp4,two_tp2,329.186
+two_tp2,four_replicas,274.068
+two_tp2,tp4,456.228

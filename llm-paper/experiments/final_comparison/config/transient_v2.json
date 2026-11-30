@@ -1,0 +1,27 @@
+{
+  "trace_name": "transient_v2",
+  "initial_topology": "two_tp2",
+  "phases": [
+    {
+      "name": "normal_workload",
+      "workload": "short_short",
+      "rps": 60,
+      "duration_sec": 600,
+      "expected_duration_sec": 600
+    },
+    {
+      "name": "temporary_change",
+      "workload": "long_short",
+      "rps": 20,
+      "duration_sec": 600,
+      "expected_duration_sec": 600
+    },
+    {
+      "name": "return_to_normal",
+      "workload": "short_short",
+      "rps": 60,
+      "duration_sec": 600,
+      "expected_duration_sec": 600
+    }
+  ]
+}

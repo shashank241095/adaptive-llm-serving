@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "runs": 6,
+  "totals": {
+    "offered": 97200,
+    "within": 26481,
+    "including_drain": 28010,
+    "http_429": 58924,
+    "http_503": 10266,
+    "other_status": 0,
+    "token_mismatches": 0
+  },
+  "comparisons": [
+    {
+      "horizon": "short",
+      "baseline": "greedy",
+      "v2_within": 2357,
+      "baseline_within": 1421,
+      "within_change_pct": 65.86910626319494,
+      "drain_change_pct": 55.847255369928405,
+      "successful_p95_change_pct": 97.72517464120006,
+      "same_initial_topology": true
+    },
+    {
+      "horizon": "short",
+      "baseline": "static_best",
+      "v2_within": 2357,
+      "baseline_within": 3853,
+      "within_change_pct": -38.826888139112384,
+      "drain_change_pct": -36.38577691183633,
+      "successful_p95_change_pct": 97.86474605619229,
+      "same_initial_topology": false
+    },
+    {
+      "horizon": "long",
+      "baseline": "static_current",
+      "v2_within": 6035,
+      "baseline_within": 5006,
+      "within_change_pct": 20.55533359968038,
+      "drain_change_pct": 19.517293804637028,
+      "successful_p95_change_pct": -47.08443162459339,
+      "same_initial_topology": true
+    },
+    {
+      "horizon": "long",
+      "baseline": "static_best",
+      "v2_within": 6035,
+      "baseline_within": 7809,
+      "within_change_pct": -22.717377385068517,
+      "drain_change_pct": -22.02107873527588,
+      "successful_p95_change_pct": -0.5307177919003814,
+      "same_initial_topology": false
+    }
+  ],
+  "notes": [
+    "Latency percentiles: nearest rank, HTTP 200 only.",
+    "HTTP 503 outside harness interval is a diagnostic, not automatic invalidation; confirm timing in original logs.",
+    "Single repetition per cell; no inferential error bars.",
+    "Setup time excluded from fixed-window comparison.",
+    "No raw data altered."
+  ]
+}

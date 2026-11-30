@@ -1,0 +1,25 @@
+CAPACITY VALIDATION STARTED
+READY: two_tp2
+Preparing prompt pools
+Prompt pool: short_short {128}
+Prompt pool: short_long {128}
+READY: two_tp2
+PREFLIGHT PASSED: two_tp2 short_short
+RUNNING: two_tp2 short_short 60
+RESULT: {"topology": "two_tp2", "workload": "short_short", "arrival_rps": 60, "duration_sec": 180, "requests": 10800, "successful": 5526, "rejected_429": 5274, "failures": 0, "invalid_tokens": 0, "offer_rps": 30.7, "drain_rps": 29.682, "steady_rps": 30.644, "valid": true}
+READY: two_tp2
+PREFLIGHT PASSED: two_tp2 short_long
+RUNNING: two_tp2 short_long 16
+RESULT: {"topology": "two_tp2", "workload": "short_long", "arrival_rps": 16, "duration_sec": 180, "requests": 2880, "successful": 1612, "rejected_429": 1268, "failures": 0, "invalid_tokens": 0, "offer_rps": 8.956, "drain_rps": 7.828, "steady_rps": 8.167, "valid": true}
+SWITCHING TO: four_replicas
+READY: four_replicas
+SWITCH COMPLETE: 545.0166673820931
+READY: four_replicas
+PREFLIGHT PASSED: four_replicas short_short
+RUNNING: four_replicas short_short 60
+RESULT: {"topology": "four_replicas", "workload": "short_short", "arrival_rps": 60, "duration_sec": 180, "requests": 10800, "successful": 7378, "rejected_429": 3422, "failures": 0, "invalid_tokens": 0, "offer_rps": 40.989, "drain_rps": 39.73, "steady_rps": 39.922, "valid": true}
+READY: four_replicas
+PREFLIGHT PASSED: four_replicas short_long
+RUNNING: four_replicas short_long 16
+RESULT: {"topology": "four_replicas", "workload": "short_long", "arrival_rps": 16, "duration_sec": 180, "requests": 2880, "successful": 1672, "rejected_429": 1208, "failures": 0, "invalid_tokens": 0, "offer_rps": 9.289, "drain_rps": 8.075, "steady_rps": 8.456, "valid": true}
+ALL CAPACITY EXPERIMENTS COMPLETE

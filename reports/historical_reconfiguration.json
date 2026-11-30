@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "rows": 6,
+  "notes": [
+    "One historical observation per directed pair.",
+    "Cumulative readiness and total are overlapping, not additive.",
+    "Final calibration outer elapsed and live harness times are separate from reverse setup timing."
+  ]
+}

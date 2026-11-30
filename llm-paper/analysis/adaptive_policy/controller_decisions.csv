@@ -1,0 +1,7 @@
+timestamp,workload,observed_rps,matched_rps,current_topology,target_topology,switch_cost_sec,goodput_gain_rps,break_even_sec,required_duration_sec,expected_duration_sec,decision,reason,executed
+2026-11-23T04:17:46.360182,long_short,20.45,20.0,tp4,four_replicas,273.906,5.2,584.68,730.85,900.0,SWITCH,goodput_gain,True
+2026-11-23T04:29:18.298519,short_short,61.27,60.0,four_replicas,two_tp2,417.88,12.63,1530.9,1913.625,2400.0,SWITCH,goodput_gain,True
+2026-11-23T04:59:44.778412,long_short,20.0,20.0,tp4,four_replicas,342.975,5.2,732.1147510459792,915.143,600.0,STAY,phase_too_short,False
+2026-11-23T05:05:17.396791,long_short,20.0,20.0,tp4,four_replicas,342.975,5.2,732.1147510459792,915.143,1200.0,SWITCH,goodput_gain,True
+2026-11-23T05:18:22.066502,short_short,60.0,60.0,four_replicas,two_tp2,417.88,12.63,1530.9000000000003,1913.625,1200.0,STAY,phase_too_short,False
+2026-11-23T05:23:49.935041,short_short,60.0,60.0,four_replicas,two_tp2,417.88,12.63,1530.9000000000003,1913.625,2400.0,SWITCH,goodput_gain,True

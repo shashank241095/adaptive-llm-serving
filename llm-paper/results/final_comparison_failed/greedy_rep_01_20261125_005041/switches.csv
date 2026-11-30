@@ -1,0 +1,3 @@
+timestamp_start_utc,from_topology,to_topology,counted,shutdown_sec,launch_dispatch_sec,model_health_sec,direct_inference_sec,gateway_topology_ready_sec,gateway_inference_sec,total_switch_sec,success,error
+2026-11-24T23:44:51.273086+00:00,four_replicas,tp4,False,1.201,0.015,439.703,0.866,445.892,0.117,446.009,True,
+2026-11-24T23:52:37.577019+00:00,tp4,four_replicas,True,341.118,False,"HTTPStatusError(""Client error '429 Too Many Requests' for url 'http://127.0.0.1:8000/generate'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"")"

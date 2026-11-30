@@ -1,0 +1,14 @@
+{
+  "workload": "short_short",
+  "target_rps": 60.0,
+  "duration_sec": 750.0,
+  "start_epoch": 1795411313.8452046,
+  "total_requests": 45000,
+  "success_200": 16418,
+  "rejected_429": 4064,
+  "other_status": 24518,
+  "exceptions": 0,
+  "elapsed_sec": 754.173,
+  "p50_latency_ms": 5248.246,
+  "p95_latency_ms": 6228.453
+}

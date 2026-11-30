@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "kind": "conceptual_vector_diagram",
+  "source_sha256": {
+    "experiments/final_comparison/run_focused_v2.py": "aec4812fe4440753c432b9c253638c688a0643edcb8755c5faf81d0d319065f0",
+    "experiments/final_comparison/run_policy_trial_v2.py": "578fc1e232c1002cdf9f5dd8d436d6cf094f9798d2a7c663d71529876d440c80"
+  },
+  "notes": [
+    "Simplified focused V2 decision path; duration hint supplied, not learned.",
+    "Threshold accounts for zero-service switching assumption and positive rate gain."
+  ]
+}

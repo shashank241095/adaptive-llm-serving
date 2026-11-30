@@ -1,0 +1,30 @@
+{
+  "rates": {
+    "short_short": {
+      "two_tp2": 30.644,
+      "four_replicas": 39.922
+    },
+    "short_long": {
+      "two_tp2": 8.167,
+      "four_replicas": 8.456
+    },
+    "long_long": {
+      "four_replicas": 4.433,
+      "two_tp2": 2.167
+    }
+  },
+  "switch_costs": {
+    "two_tp2->four_replicas": 545.0166673820931,
+    "four_replicas->two_tp2": 544.2863735660212
+  },
+  "winners": {
+    "short_short": "four_replicas",
+    "short_long": "four_replicas",
+    "long_long": "four_replicas"
+  },
+  "crossover": false,
+  "smoke_test_passed": true,
+  "promising_scenarios": [],
+  "issues": [],
+  "decision": "NO_GO_NO_CROSSOVER"
+}

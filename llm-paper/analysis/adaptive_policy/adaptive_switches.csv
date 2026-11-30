@@ -1,0 +1,7 @@
+timestamp,from_topology,to_topology,shutdown_sec,launch_dispatch_sec,model_health_sec,direct_inference_sec,direct_service_ready_sec,gateway_topology_ready_sec,gateway_inference_sec,total_switch_sec,success
+2026-11-23T04:01:58.153743,two_tp2,tp4,1.178,0.04,453.354,0.966,455.538,456.027,0.201,456.228,True
+2026-11-23T04:23:30.451309,tp4,four_replicas,1.186,0.028,332.687,0.928,334.829,337.217,5.758,342.975,True
+2026-11-23T04:35:47.796422,four_replicas,two_tp2,1.185,0.011,382.626,1.31,385.132,385.697,2.726,388.422,True
+2026-11-23T04:56:18.230193,two_tp2,tp4,1.174,0.04,361.009,0.837,363.061,367.576,0.233,367.81,True
+2026-11-23T05:10:01.612946,tp4,four_replicas,1.193,0.023,265.784,5.701,272.701,273.028,10.119,283.147,True
+2026-11-23T05:30:37.596709,four_replicas,two_tp2,1.232,0.031,400.996,0.893,403.153,405.61,0.756,406.367,True

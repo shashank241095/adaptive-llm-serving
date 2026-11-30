@@ -1,0 +1,27 @@
+{
+  "trace_name": "transient_workload_v1",
+  "initial_topology": "tp4",
+  "phases": [
+    {
+      "name": "normal_workload",
+      "workload": "short_long",
+      "rps": 8,
+      "duration_sec": 600,
+      "expected_duration_sec": 600
+    },
+    {
+      "name": "temporary_workload_change",
+      "workload": "long_short",
+      "rps": 20,
+      "duration_sec": 600,
+      "expected_duration_sec": 600
+    },
+    {
+      "name": "return_to_normal",
+      "workload": "short_long",
+      "rps": 8,
+      "duration_sec": 600,
+      "expected_duration_sec": 600
+    }
+  ]
+}

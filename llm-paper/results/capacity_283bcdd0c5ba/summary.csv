@@ -1,0 +1,5 @@
+topology,workload,arrival_rps,duration_sec,requests,successful,rejected_429,failures,invalid_tokens,offer_rps,drain_rps,steady_rps,valid
+two_tp2,short_short,60,180,10800,5526,5274,0,0,30.7,29.682,30.644,True
+two_tp2,short_long,16,180,2880,1612,1268,0,0,8.956,7.828,8.167,True
+four_replicas,short_short,60,180,10800,7378,3422,0,0,40.989,39.73,39.922,True
+four_replicas,short_long,16,180,2880,1672,1208,0,0,9.289,8.075,8.456,True

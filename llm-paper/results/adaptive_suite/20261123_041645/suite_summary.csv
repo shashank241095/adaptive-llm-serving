@@ -1,0 +1,3 @@
+scenario,start_topology,workload,rps,traffic_duration_sec,expected_duration_sec,expected_target,final_topology,controller_rc,traffic_rc,success
+tp4_long_short_20,tp4,long_short,20.0,600,900,four_replicas,four_replicas,0,0,True
+four_replicas_short_short_60,four_replicas,short_short,60.0,650,2400,two_tp2,two_tp2,0,0,True

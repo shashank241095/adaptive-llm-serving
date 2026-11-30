@@ -1,0 +1,71 @@
+{
+  "rates": {
+    "short_short": {
+      "two_tp2": 30.644,
+      "four_replicas": 39.922
+    },
+    "short_long": {
+      "two_tp2": 8.167,
+      "four_replicas": 8.456
+    },
+    "long_long": {
+      "four_replicas": 4.433,
+      "two_tp2": 2.167
+    }
+  },
+  "switch_costs": {
+    "two_tp2->four_replicas": 545.0166673820931,
+    "four_replicas->two_tp2": 544.2863735660212
+  },
+  "evidence": [
+    {
+      "directory": "capacity_283bcdd0c5ba",
+      "original_metadata": {
+        "from": "two_tp2",
+        "to": "four_replicas",
+        "elapsed_sec": 545.0166673820931
+      },
+      "verified_direction": "two_tp2->four_replicas",
+      "switch_log": {
+        "timestamp_start_utc": "2026-11-28T23:58:28.483451+00:00",
+        "from_topology": "two_tp2",
+        "to_topology": "four_replicas",
+        "counted": "False",
+        "shutdown_sec": "1.287",
+        "launch_dispatch_sec": "0.13",
+        "model_health_sec": "541.178",
+        "direct_inference_sec": "0.895",
+        "gateway_topology_ready_sec": "543.536",
+        "gateway_inference_sec": "1.131",
+        "total_switch_sec": "544.667",
+        "success": "True",
+        "error": ""
+      }
+    },
+    {
+      "directory": "long_long_283bcdd0c5ba",
+      "original_metadata": {
+        "from": "four_replicas",
+        "to": "four_replicas",
+        "elapsed_sec": 544.2863735660212
+      },
+      "verified_direction": "four_replicas->two_tp2",
+      "switch_log": {
+        "timestamp_start_utc": "2026-11-29T00:33:18.587569+00:00",
+        "from_topology": "four_replicas",
+        "to_topology": "two_tp2",
+        "counted": "False",
+        "shutdown_sec": "1.348",
+        "launch_dispatch_sec": "0.21",
+        "model_health_sec": "541.327",
+        "direct_inference_sec": "0.797",
+        "gateway_topology_ready_sec": "543.698",
+        "gateway_inference_sec": "0.142",
+        "total_switch_sec": "543.84",
+        "success": "True",
+        "error": ""
+      }
+    }
+  ],
+  "safety_factor": 1.25
+}

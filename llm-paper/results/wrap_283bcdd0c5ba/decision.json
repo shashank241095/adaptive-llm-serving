@@ -1,0 +1,33 @@
+{
+  "rates": {
+    "short_short": {
+      "two_tp2": 30.644,
+      "four_replicas": 39.922
+    },
+    "short_long": {
+      "two_tp2": 8.167,
+      "four_replicas": 8.456
+    },
+    "long_long": {
+      "four_replicas": 4.433,
+      "two_tp2": 2.167
+    }
+  },
+  "switch_costs": {
+    "two_tp2->four_replicas": 545.0166673820931,
+    "four_replicas->four_replicas": 544.2863735660212
+  },
+  "winners": {
+    "short_short": "four_replicas",
+    "short_long": "four_replicas",
+    "long_long": "four_replicas"
+  },
+  "crossover": false,
+  "smoke_test_passed": false,
+  "promising_scenarios": [],
+  "issues": [
+    "V2 decision smoke test failed",
+    "Capacity or switch measurements incomplete"
+  ],
+  "decision": "REVIEW_REQUIRED"
+}

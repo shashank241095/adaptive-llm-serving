@@ -1,0 +1,165 @@
+=== FINAL COMPARISON PREFLIGHT ===
+Python syntax: OK
+Required files: OK
+4 GPUs: OK
+Gateway: OK
+=== PREFLIGHT COMPLETE ===
+===== RUN 1/12: run_01_static_best_rep1.sh =====
+SETUP -> four_replicas
+
+######################################################################
+static_best rep 1 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 18.3 RPS
+observation 2/3: long_short 18.84 RPS
+observation 3/3: long_short 19.12 RPS
+{
+  "timestamp_utc": "2026-11-24T23:12:56.429574+00:00",
+  "policy": "static_best",
+  "repetition": 1,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 19.12,
+  "current_topology": "four_replicas",
+  "target_topology": "four_replicas",
+  "decision": "STAY static_best=four_replicas",
+  "expected_duration_sec": 600
+}
+{
+  "timestamp_utc": "2026-11-24T23:22:51.860374+00:00",
+  "policy": "static_best",
+  "repetition": 1,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 600,
+  "expected_duration_sec": 600,
+  "start_topology": "four_replicas",
+  "final_topology": "four_replicas",
+  "decision": "STAY static_best=four_replicas",
+  "switch_sec": 0.0,
+  "requests": 12000,
+  "successful": 6472,
+  "rejected_429": 5528,
+  "failures": 0,
+  "success_rate_pct": 53.933,
+  "goodput_offer_window_rps": 10.787,
+  "p50_ms": 23979.68,
+  "p95_ms": 25809.246,
+  "p99_ms": 25952.383
+}
+
+######################################################################
+static_best rep 1 phase 2 long_phase_1200
+######################################################################
+observation 1/3: long_short 20.0 RPS
+observation 2/3: long_short 20.0 RPS
+observation 3/3: long_short 20.0 RPS
+{
+  "timestamp_utc": "2026-11-24T23:23:47.561753+00:00",
+  "policy": "static_best",
+  "repetition": 1,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "observed_rps": 20.0,
+  "current_topology": "four_replicas",
+  "target_topology": "four_replicas",
+  "decision": "STAY static_best=four_replicas",
+  "expected_duration_sec": 1200
+}
+{
+  "timestamp_utc": "2026-11-24T23:43:07.786608+00:00",
+  "policy": "static_best",
+  "repetition": 1,
+  "phase": "long_phase_1200",
+  "workload": "long_short",
+  "rps": 20,
+  "duration_sec": 1200,
+  "expected_duration_sec": 1200,
+  "start_topology": "four_replicas",
+  "final_topology": "four_replicas",
+  "decision": "STAY static_best=four_replicas",
+  "switch_sec": 0.0,
+  "requests": 24000,
+  "successful": 12793,
+  "rejected_429": 11207,
+  "failures": 0,
+  "success_rate_pct": 53.304,
+  "goodput_offer_window_rps": 10.661,
+  "p50_ms": 24030.62,
+  "p95_ms": 25845.597,
+  "p99_ms": 25978.837
+}
+
+COMPLETE
+{
+  "timestamp_utc": "2026-11-24T23:43:07.854336+00:00",
+  "policy": "static_best",
+  "repetition": 1,
+  "trace_name": "focused_long_short_20",
+  "duration_sec": 1800.0,
+  "requests": 36000,
+  "successful": 19265,
+  "rejected_429": 16735,
+  "failures": 0,
+  "success_rate_pct": 53.514,
+  "goodput_offer_window_rps": 10.703,
+  "counted_switches": 0,
+  "total_counted_switch_sec": 0,
+  "final_topology": "four_replicas"
+}
+===== COMPLETE 1/12 =====
+===== RUN 2/12: run_02_greedy_rep1.sh =====
+SETUP -> tp4
+
+######################################################################
+greedy rep 1 phase 1 short_phase_600
+######################################################################
+observation 1/3: long_short 19.82 RPS
+observation 2/3: long_short 19.88 RPS
+observation 3/3: long_short 19.91 RPS
+{
+  "timestamp_utc": "2026-11-24T23:52:37.480867+00:00",
+  "policy": "greedy",
+  "repetition": 1,
+  "phase": "short_phase_600",
+  "workload": "long_short",
+  "observed_rps": 19.91,
+  "current_topology": "tp4",
+  "target_topology": "four_replicas",
+  "decision": "SWITCH->four_replicas",
+  "expected_duration_sec": 600,
+  "matched_rps": 20.0
+}
+Traceback (most recent call last):
+  File "/workspace/llm-paper/experiments/final_comparison/run_policy_trial.py", line 291, in <module>
+    if __name__=='__main__': asyncio.run(main(parse()))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/workspace/llm-paper/experiments/final_comparison/run_policy_trial.py", line 281, in main
+    if do: sw=await asyncio.to_thread(switch,cur,target,slog,True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/llm-paper/experiments/final_comparison/run_policy_trial.py", line 143, in switch
+    gateway_inference(); t6=time.perf_counter()
+    ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/llm-paper/experiments/final_comparison/run_policy_trial.py", line 131, in gateway_inference
+    r=httpx.post(GATEWAY+'/generate', json={'prompt':'Return ready.','max_tokens':8,'benchmark':True}, timeout=180); r.raise_for_status()
+                                                                                                                     ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/llm-paper/.venv/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'http://127.0.0.1:8000/generate'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429

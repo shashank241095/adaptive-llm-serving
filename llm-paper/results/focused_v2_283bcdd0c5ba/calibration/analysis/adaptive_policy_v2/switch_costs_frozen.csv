@@ -1,0 +1,3 @@
+from_topology,to_topology,effective_switch_sec
+two_tp2,four_replicas,545.0166673820931
+four_replicas,two_tp2,544.2863735660212

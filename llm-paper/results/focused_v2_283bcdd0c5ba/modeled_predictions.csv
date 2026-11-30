@@ -1,0 +1,9 @@
+horizon,policy,duration_sec,predicted_switch,predicted_successful
+short,static_best,900,False,3989.7
+short,static_current,900,False,1950.3
+short,greedy,900,True,1415.02
+short,ours,900,False,1950.3
+long,static_best,1800,False,7979.4
+long,static_current,1800,False,3900.6
+long,greedy,1800,True,5404.72
+long,ours,1800,True,5404.72

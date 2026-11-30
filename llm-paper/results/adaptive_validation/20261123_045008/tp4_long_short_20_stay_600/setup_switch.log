@@ -1,0 +1,27 @@
+
+========================================================================
+RUNTIME TOPOLOGY SWITCH
+========================================================================
+Expected current: two_tp2
+Detected current: two_tp2
+Target: tp4
+
+SWITCHING: two_tp2 -> tp4
+Waiting for target model health...
+Waiting for gateway topology state...
+
+========================================================================
+SWITCH COMPLETE
+========================================================================
+timestamp: 2026-11-23T04:56:18.230193
+from_topology: two_tp2
+to_topology: tp4
+shutdown_sec: 1.174
+launch_dispatch_sec: 0.04
+model_health_sec: 361.009
+direct_inference_sec: 0.837
+direct_service_ready_sec: 363.061
+gateway_topology_ready_sec: 367.576
+gateway_inference_sec: 0.233
+total_switch_sec: 367.81
+success: True

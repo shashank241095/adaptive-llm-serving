@@ -1,0 +1,20 @@
+{
+  "current": "two_tp2",
+  "candidate": "four_replicas",
+  "switch": true,
+  "observation_elapsed_sec": 70.09877923992462,
+  "observed_rps": 12.0,
+  "metadata": {
+    "matched_rps": 12.0,
+    "current_throughput_rps": 2.167,
+    "target_throughput_rps": 4.433,
+    "throughput_gain_rps": 2.266,
+    "remaining_expected_sec": 1729.9012207600754,
+    "policy_reason": "throughput_gain",
+    "profiled_switch_cost_sec": 545.0166673820931,
+    "effective_switch_cost_sec": 545.0166673820931,
+    "break_even_total_sec": 1066.2219269659395,
+    "required_duration_sec": 1332.7774087074245,
+    "predicted_net_gain_requests": 1503.8972797375118
+  }
+}

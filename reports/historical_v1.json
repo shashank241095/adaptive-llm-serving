@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "rows": 8,
+  "notes": [
+    "V1 counts include drain; not comparable directly to V2 fixed-window metric.",
+    "Two repetitions per policy; dots are observations, no inferential error bars.",
+    "Token-aware is a local proxy, not an implementation of a named external serving system.",
+    "Partial and failed attempts excluded from completed-run summary, retained in source."
+  ]
+}

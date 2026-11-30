@@ -1,0 +1,3 @@
+timestamp_utc,policy,repetition,phase,workload,rps,duration_sec,expected_duration_sec,start_topology,final_topology,decision,switch_sec,requests,successful,rejected_429,failures,success_rate_pct,goodput_offer_window_rps,p50_ms,p95_ms,p99_ms
+2026-11-24T23:22:51.860374+00:00,static_best,1,short_phase_600,long_short,20,600,600,four_replicas,four_replicas,STAY static_best=four_replicas,0.0,12000,6472,5528,0,53.933,10.787,23979.68,25809.246,25952.383
+2026-11-24T23:43:07.786608+00:00,static_best,1,long_phase_1200,long_short,20,1200,1200,four_replicas,four_replicas,STAY static_best=four_replicas,0.0,24000,12793,11207,0,53.304,10.661,24030.62,25845.597,25978.837

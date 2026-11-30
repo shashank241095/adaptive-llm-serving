@@ -1,0 +1,3 @@
+timestamp_utc,policy,repetition,phase,workload,observed_rps,current_topology,target_topology,decision,expected_duration_sec,matched_rps,policy_reason,profiled_switch_cost_sec,effective_switch_cost_sec,break_even_sec,required_duration_sec
+2026-11-25T02:20:35.262021+00:00,ours,1,short_phase_600,long_short,19.86,tp4,four_replicas,STAY cost_aware,600,20.0,goodput_gain,273.906,342.975,732.1147510459792,915.143438807474
+2026-11-25T02:31:27.137647+00:00,ours,1,long_phase_1200,long_short,20.01,tp4,four_replicas,SWITCH->four_replicas,1200,20.0,goodput_gain,273.906,342.975,732.1147510459792,915.143438807474

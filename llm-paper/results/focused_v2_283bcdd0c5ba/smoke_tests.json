@@ -1,0 +1,55 @@
+[
+  {
+    "current": "two_tp2",
+    "remaining_sec": 830,
+    "candidate": "four_replicas",
+    "switch": false,
+    "metadata": {
+      "matched_rps": 12.0,
+      "current_throughput_rps": 2.167,
+      "target_throughput_rps": 4.433,
+      "throughput_gain_rps": 2.266,
+      "remaining_expected_sec": 830,
+      "policy_reason": "throughput_gain",
+      "profiled_switch_cost_sec": 545.0166673820931,
+      "effective_switch_cost_sec": 545.0166673820931,
+      "break_even_total_sec": 1066.2219269659395,
+      "required_duration_sec": 1332.7774087074245,
+      "predicted_net_gain_requests": -535.278886504819
+    }
+  },
+  {
+    "current": "two_tp2",
+    "remaining_sec": 1730,
+    "candidate": "four_replicas",
+    "switch": true,
+    "metadata": {
+      "matched_rps": 12.0,
+      "current_throughput_rps": 2.167,
+      "target_throughput_rps": 4.433,
+      "throughput_gain_rps": 2.266,
+      "remaining_expected_sec": 1730,
+      "policy_reason": "throughput_gain",
+      "profiled_switch_cost_sec": 545.0166673820931,
+      "effective_switch_cost_sec": 545.0166673820931,
+      "break_even_total_sec": 1066.2219269659395,
+      "required_duration_sec": 1332.7774087074245,
+      "predicted_net_gain_requests": 1504.121113495181
+    }
+  },
+  {
+    "current": "four_replicas",
+    "remaining_sec": 1730,
+    "candidate": "four_replicas",
+    "switch": false,
+    "metadata": {
+      "matched_rps": 12.0,
+      "current_throughput_rps": 4.433,
+      "target_throughput_rps": 4.433,
+      "throughput_gain_rps": 0.0,
+      "remaining_expected_sec": 1730,
+      "policy_reason": "already_best",
+      "required_duration_sec": 0.0
+    }
+  }
+]

@@ -1,0 +1,252 @@
+nohup: ignoring input
+
+========================================================================
+ADAPTIVE TOPOLOGY TEST SUITE
+========================================================================
+Initial topology: tp4
+Results directory: /workspace/llm-paper/results/adaptive_suite/20261123_041645
+
+########################################################################
+SCENARIO: tp4_long_short_20
+########################################################################
+Current topology: tp4
+Already on required topology: tp4
+
+Waiting for previous 60-second observer window to clear...
+Observer window clean.
+
+Starting traffic...
+
+Live observer:
+{
+  "ready": false,
+  "window_sec": 60,
+  "requests": 0,
+  "rps": 0.0,
+  "observed_span_sec": 0.0,
+  "median_prompt_tokens": null,
+  "median_max_tokens": null,
+  "workload": null,
+  "exact_prompt_fraction": 0.0,
+  "healthy_workers": [
+    "worker-1"
+  ]
+}
+
+Launching controller...
+
+========================================================================
+AUTO ADAPTIVE CONTROLLER
+========================================================================
+Waiting for stable observation...
+Waiting for stable observation...
+Waiting for stable observation...
+Waiting for stable observation...
+Waiting for stable observation...
+confirmation 1/3: tp4, long_short, 21.06 RPS
+confirmation 1/3: tp4, long_short, 20.73 RPS
+confirmation 2/3: tp4, long_short, 20.56 RPS
+confirmation 3/3: tp4, long_short, 20.45 RPS
+
+------------------------------------------------------------------------
+Observed workload:       long_short
+Observed RPS:            20.45
+Current topology:        tp4
+Matched policy RPS:      20.0
+Target topology:         four_replicas
+Policy reason:           goodput_gain
+Switch cost:             273.906
+Goodput gain:            5.2
+Break-even:              584.68
+Required duration:       730.85
+Expected duration:       900.0
+------------------------------------------------------------------------
+DECISION: SWITCH -> four_replicas
+REASON: goodput_gain
+
+EXECUTING REAL SWITCH...
+
+========================================================================
+RUNTIME TOPOLOGY SWITCH
+========================================================================
+Expected current: tp4
+Detected current: tp4
+Target: four_replicas
+
+SWITCHING: tp4 -> four_replicas
+Waiting for target model health...
+Waiting for gateway topology state...
+
+========================================================================
+SWITCH COMPLETE
+========================================================================
+timestamp: 2026-11-23T04:23:30.451309
+from_topology: tp4
+to_topology: four_replicas
+shutdown_sec: 1.186
+launch_dispatch_sec: 0.028
+model_health_sec: 332.687
+direct_inference_sec: 0.928
+direct_service_ready_sec: 334.829
+gateway_topology_ready_sec: 337.217
+gateway_inference_sec: 5.758
+total_switch_sec: 342.975
+success: True
+
+AUTO SWITCH SUCCESSFUL
+
+Controller finished: 0
+Traffic remains active for post-switch measurement.
+traffic active | topology = four_replicas
+traffic active | topology = four_replicas
+traffic active | topology = four_replicas
+traffic active | topology = four_replicas
+traffic active | topology = four_replicas
+traffic active | topology = four_replicas
+traffic active | topology = four_replicas
+traffic active | topology = four_replicas
+traffic active | topology = four_replicas
+
+SCENARIO RESULT:
+{
+  "scenario": "tp4_long_short_20",
+  "start_topology": "tp4",
+  "workload": "long_short",
+  "rps": 20.0,
+  "traffic_duration_sec": 600,
+  "expected_duration_sec": 900,
+  "expected_target": "four_replicas",
+  "final_topology": "four_replicas",
+  "controller_rc": 0,
+  "traffic_rc": 0,
+  "success": true
+}
+
+########################################################################
+SCENARIO: four_replicas_short_short_60
+########################################################################
+Current topology: four_replicas
+Already on required topology: four_replicas
+
+Waiting for previous 60-second observer window to clear...
+Observer still contains 356 requests...
+Observer still contains 255 requests...
+Observer still contains 154 requests...
+Observer still contains 53 requests...
+Observer window clean.
+
+Starting traffic...
+
+Live observer:
+{
+  "ready": false,
+  "window_sec": 60,
+  "requests": 0,
+  "rps": 0.0,
+  "observed_span_sec": 0.0,
+  "median_prompt_tokens": null,
+  "median_max_tokens": null,
+  "workload": null,
+  "exact_prompt_fraction": 0.0,
+  "healthy_workers": [
+    "worker-0",
+    "worker-1",
+    "worker-2",
+    "worker-3"
+  ]
+}
+
+Launching controller...
+
+========================================================================
+AUTO ADAPTIVE CONTROLLER
+========================================================================
+Waiting for stable observation...
+Waiting for stable observation...
+Waiting for stable observation...
+Waiting for stable observation...
+Waiting for stable observation...
+confirmation 1/3: four_replicas, short_short, 62.31 RPS
+confirmation 2/3: four_replicas, short_short, 61.63 RPS
+confirmation 3/3: four_replicas, short_short, 61.27 RPS
+
+------------------------------------------------------------------------
+Observed workload:       short_short
+Observed RPS:            61.27
+Current topology:        four_replicas
+Matched policy RPS:      60.0
+Target topology:         two_tp2
+Policy reason:           goodput_gain
+Switch cost:             417.88
+Goodput gain:            12.63
+Break-even:              1530.9
+Required duration:       1913.62
+Expected duration:       2400.0
+------------------------------------------------------------------------
+DECISION: SWITCH -> two_tp2
+REASON: goodput_gain
+
+EXECUTING REAL SWITCH...
+
+========================================================================
+RUNTIME TOPOLOGY SWITCH
+========================================================================
+Expected current: four_replicas
+Detected current: four_replicas
+Target: two_tp2
+
+SWITCHING: four_replicas -> two_tp2
+Waiting for target model health...
+Waiting for gateway topology state...
+
+========================================================================
+SWITCH COMPLETE
+========================================================================
+timestamp: 2026-11-23T04:35:47.796422
+from_topology: four_replicas
+to_topology: two_tp2
+shutdown_sec: 1.185
+launch_dispatch_sec: 0.011
+model_health_sec: 382.626
+direct_inference_sec: 1.31
+direct_service_ready_sec: 385.132
+gateway_topology_ready_sec: 385.697
+gateway_inference_sec: 2.726
+total_switch_sec: 388.422
+success: True
+
+AUTO SWITCH SUCCESSFUL
+
+Controller finished: 0
+Traffic remains active for post-switch measurement.
+traffic active | topology = two_tp2
+traffic active | topology = two_tp2
+traffic active | topology = two_tp2
+traffic active | topology = two_tp2
+traffic active | topology = two_tp2
+traffic active | topology = two_tp2
+traffic active | topology = two_tp2
+traffic active | topology = two_tp2
+traffic active | topology = two_tp2
+
+SCENARIO RESULT:
+{
+  "scenario": "four_replicas_short_short_60",
+  "start_topology": "four_replicas",
+  "workload": "short_short",
+  "rps": 60.0,
+  "traffic_duration_sec": 650,
+  "expected_duration_sec": 2400,
+  "expected_target": "two_tp2",
+  "final_topology": "two_tp2",
+  "controller_rc": 0,
+  "traffic_rc": 0,
+  "success": true
+}
+
+========================================================================
+ALL SCENARIOS COMPLETE
+========================================================================
+Suite summary: /workspace/llm-paper/results/adaptive_suite/20261123_041645/suite_summary.csv
+Controller decisions: /workspace/llm-paper/analysis/adaptive_policy/controller_decisions.csv
+Runtime switches: /workspace/llm-paper/analysis/adaptive_policy/adaptive_switches.csv

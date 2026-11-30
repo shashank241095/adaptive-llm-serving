@@ -1,0 +1,95 @@
+===== PREPARING FINAL SCREENING =====
+Screening runner prepared successfully
+CAPACITY VALIDATION STARTED
+READY: four_replicas
+Preparing prompt pools
+Prompt pool: long_long {2048}
+READY: four_replicas
+PREFLIGHT PASSED: four_replicas long_long
+RUNNING: four_replicas long_long 12
+RESULT: {"topology": "four_replicas", "workload": "long_long", "arrival_rps": 12, "duration_sec": 180, "requests": 2160, "successful": 942, "rejected_429": 1218, "failures": 0, "invalid_tokens": 0, "offer_rps": 5.233, "drain_rps": 4.197, "steady_rps": 4.433, "valid": true}
+SWITCHING TO: two_tp2
+READY: two_tp2
+SWITCH COMPLETE: 544.2863735660212
+READY: two_tp2
+PREFLIGHT PASSED: two_tp2 long_long
+RUNNING: two_tp2 long_long 12
+RESULT: {"topology": "two_tp2", "workload": "long_long", "arrival_rps": 12, "duration_sec": 180, "requests": 2160, "successful": 520, "rejected_429": 1640, "failures": 0, "invalid_tokens": 0, "offer_rps": 2.889, "drain_rps": 2.171, "steady_rps": 2.167, "valid": true}
+ALL CAPACITY EXPERIMENTS COMPLETE
+===== STARTING OFFLINE ANALYSIS =====
+
+===== CAPACITY ANALYSIS =====
+{
+  "short_short": {
+    "two_tp2": 30.644,
+    "four_replicas": 39.922
+  },
+  "short_long": {
+    "two_tp2": 8.167,
+    "four_replicas": 8.456
+  },
+  "long_long": {
+    "four_replicas": 4.433,
+    "two_tp2": 2.167
+  }
+}
+
+===== TOPOLOGY WINNERS =====
+short_short winner: four_replicas gain: 30.28 %
+short_long winner: four_replicas gain: 3.54 %
+long_long winner: four_replicas gain: 104.57 %
+Performance crossover: False
+
+===== MEASURED SWITCH COSTS =====
+('two_tp2', 'four_replicas') 545.02 seconds
+('four_replicas', 'four_replicas') 544.29 seconds
+
+===== BREAK-EVEN ANALYSIS =====
+short_short two_tp2 -> four_replicas required duration: 48.86 minutes
+short_long two_tp2 -> four_replicas required duration: 332.23 minutes
+long_long two_tp2 -> four_replicas required duration: 22.21 minutes
+
+===== V2 CONTROLLER SMOKE TEST =====
+Traceback (most recent call last):
+  File "/workspace/llm-paper/results/wrap_283bcdd0c5ba/analyze.py", line 175, in <module>
+    assert result[0] == expected, result
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('two_tp2', False, {'matched_rps': 16, 'current_throughput_rps': 5.0, 'target_throughput_rps': 10.0, 'throughput_gain_rps': 5.0, 'remaining_expected_sec': 100, 'policy_reason': 'throughput_gain', 'profiled_switch_cost_sec': 100.0, 'effective_switch_cost_sec': 100.0, 'break_even_total_sec': 200.0, 'required_duration_sec': 250.0, 'predicted_net_gain_requests': -500.0})
+
+===== OFFLINE POLICY SIMULATION =====
+
+===== FINAL DECISION =====
+{
+  "rates": {
+    "short_short": {
+      "two_tp2": 30.644,
+      "four_replicas": 39.922
+    },
+    "short_long": {
+      "two_tp2": 8.167,
+      "four_replicas": 8.456
+    },
+    "long_long": {
+      "four_replicas": 4.433,
+      "two_tp2": 2.167
+    }
+  },
+  "switch_costs": {
+    "two_tp2->four_replicas": 545.0166673820931,
+    "four_replicas->four_replicas": 544.2863735660212
+  },
+  "winners": {
+    "short_short": "four_replicas",
+    "short_long": "four_replicas",
+    "long_long": "four_replicas"
+  },
+  "crossover": false,
+  "smoke_test_passed": false,
+  "promising_scenarios": [],
+  "issues": [
+    "V2 decision smoke test failed",
+    "Capacity or switch measurements incomplete"
+  ],
+  "decision": "REVIEW_REQUIRED"
+}
+===== WORKFLOW FINISHED =====

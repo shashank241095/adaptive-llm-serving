@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-11-24T23:43:07.854336+00:00",
+  "policy": "static_best",
+  "repetition": 1,
+  "trace_name": "focused_long_short_20",
+  "duration_sec": 1800.0,
+  "requests": 36000,
+  "successful": 19265,
+  "rejected_429": 16735,
+  "failures": 0,
+  "success_rate_pct": 53.514,
+  "goodput_offer_window_rps": 10.703,
+  "counted_switches": 0,
+  "total_counted_switch_sec": 0,
+  "final_topology": "four_replicas"
+}

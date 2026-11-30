@@ -1,0 +1,2 @@
+timestamp_start_utc,from_topology,to_topology,counted,shutdown_sec,launch_dispatch_sec,model_health_sec,direct_inference_sec,gateway_topology_ready_sec,gateway_inference_sec,total_switch_sec,success,error
+2026-11-29T02:34:48.344541+00:00,two_tp2,four_replicas,True,1.226,0.077,480.339,1.453,483.134,2.95,486.084,True,

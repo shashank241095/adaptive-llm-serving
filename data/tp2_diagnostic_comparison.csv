@@ -1,0 +1,4 @@
+label,offered,successful,backend_tps_samples,median_backend_tps,source,source_sha256
+Allocation 1,1800,1767,1767,42.84340619533968,results/final_blackwell/characterization/two_tp2/trial_01/raw/short_short__60rps.csv,28f86b52edb6a097942eafe5b61dc1233cba5f402c18807283144924dafcd484
+Allocation 2 / default,1800,944,944,21.1954611592259,results/tp2_diagnostics/20261125_062323/raw/short_short__60rps.csv,393c1720556e295237593d7c86a37c3b998726de8bfb8527267aaaa7d602e159
+Allocation 2 / sampler off,1800,1024,1024,22.327458699904685,results/tp2_diagnostics/sampler_off_20261125_063756/raw/short_short__60rps.csv,528f6e142d7ca246146edd5458671c295d47573c4c568aaf9061b8e3b0b6649c

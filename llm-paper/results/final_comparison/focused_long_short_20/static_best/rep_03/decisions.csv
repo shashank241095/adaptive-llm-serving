@@ -1,0 +1,2 @@
+timestamp_utc,policy,repetition,phase,workload,observed_rps,current_topology,target_topology,decision,expected_duration_sec
+2026-11-25T05:23:25.633001+00:00,static_best,3,short_phase_600,long_short,20.19,four_replicas,four_replicas,STAY static_best=four_replicas,600

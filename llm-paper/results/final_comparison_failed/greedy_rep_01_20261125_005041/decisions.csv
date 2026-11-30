@@ -1,0 +1,2 @@
+timestamp_utc,policy,repetition,phase,workload,observed_rps,current_topology,target_topology,decision,expected_duration_sec,matched_rps
+2026-11-24T23:52:37.480867+00:00,greedy,1,short_phase_600,long_short,19.91,tp4,four_replicas,SWITCH->four_replicas,600,20.0

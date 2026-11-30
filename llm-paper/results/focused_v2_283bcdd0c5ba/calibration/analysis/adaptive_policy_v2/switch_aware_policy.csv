@@ -1,0 +1,3 @@
+current_topology,target_topology,switch_cost_sec
+two_tp2,four_replicas,545.0166673820931
+four_replicas,two_tp2,544.2863735660212

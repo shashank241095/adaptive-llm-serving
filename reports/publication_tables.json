@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "rows": 6,
+  "source_sha256": {
+    "data/focused_v2_metrics.csv": "0044da828b3a4a0e46bc06cfed51584dc9d395d2c8bc9ba0558ceb25122b443c",
+    "reports/focused_v2_audit.json": "27949caad06b2c4ca49f4d39cf70643b1ddf334d14b14e5e25c0908af1bc91b3"
+  },
+  "notes": [
+    "HTTP 200 includes drain; within-window completions exclude drain.",
+    "P95 over successful requests only, nearest rank.",
+    "Setup excluded. Static-Best preconfigured. One repetition per focused cell."
+  ]
+}

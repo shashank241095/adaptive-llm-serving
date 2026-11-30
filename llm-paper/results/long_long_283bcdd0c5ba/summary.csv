@@ -1,0 +1,3 @@
+topology,workload,arrival_rps,duration_sec,requests,successful,rejected_429,failures,invalid_tokens,offer_rps,drain_rps,steady_rps,valid
+four_replicas,long_long,12,180,2160,942,1218,0,0,5.233,4.197,4.433,True
+two_tp2,long_long,12,180,2160,520,1640,0,0,2.889,2.171,2.167,True

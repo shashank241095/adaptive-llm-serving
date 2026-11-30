@@ -1,0 +1,25 @@
+Building exact 2048-token prompt...
+Exact prompt ready: 2048 tokens
+
+========================================================================
+WORKLOAD: long_short
+RPS: 20.0
+Duration: 700.0s
+Total offered requests: 14000
+========================================================================
+
+WORKLOAD COMPLETE
+{
+  "workload": "long_short",
+  "target_rps": 20.0,
+  "duration_sec": 700.0,
+  "start_epoch": 1795410202.5276325,
+  "total_requests": 14000,
+  "success_200": 4038,
+  "rejected_429": 4381,
+  "other_status": 5581,
+  "exceptions": 0,
+  "elapsed_sec": 715.596,
+  "p50_latency_ms": 23968.606,
+  "p95_latency_ms": 48568.447
+}
